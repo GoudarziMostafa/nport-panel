@@ -1,0 +1,1951 @@
+{
+  "files": {
+    "data/raw/sec_ncen/2018q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:58:58.352800+00:00",
+      "sha256": "8f94b1b1630c04f4b27b0f0a4691dd6daaf0d67e887fb3e3072aa56febb22194",
+      "size_bytes": 655684,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2018q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2018q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:58:58.720750+00:00",
+      "sha256": "2789823477f303a5615ed8f6d3d6b8904210ab5ad776321e7683c1bd410fad3b",
+      "size_bytes": 4322296,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2018q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2019q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:00.353679+00:00",
+      "sha256": "0182b4fddf85c294434f58266398590e5dc2a4a33be3a5f5460178de229a6519",
+      "size_bytes": 10964691,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2019q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2019q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:01.877125+00:00",
+      "sha256": "73b97d7bb2477e81df33d06301c2e343020768c05de50bbc9b6a441c7c569d7b",
+      "size_bytes": 9948476,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2019q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2019q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:04.008648+00:00",
+      "sha256": "fed528ab8445d3bc3b38275b6c55bd4a9b6e26200e24e9a7ca59e744ee023d31",
+      "size_bytes": 13564033,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2019q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2019q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:05.832217+00:00",
+      "sha256": "eaa9669018b97c19e974b9dcf061586383a0c48d556dff152c46ec5b81e07b2d",
+      "size_bytes": 11847950,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2019q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2020q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:40:29.429524+00:00",
+      "sha256": "555e8010891c503743c46abf2eb898850862398ffdd6aedf60b88b33b4be1a3f",
+      "size_bytes": 16453431,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2020q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2020q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:07.031165+00:00",
+      "sha256": "761bf89b94b04f2c841cd7d862d035963b3dd829408f19b588ccc7eaeb60c101",
+      "size_bytes": 7987682,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2020q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2020q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:07.925758+00:00",
+      "sha256": "6c61cc7a16c7291fb2646ea6266a6ab647c60b79e30e843263af0e8a0ce60a66",
+      "size_bytes": 4991240,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2020q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2020q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:09.090391+00:00",
+      "sha256": "b0a7eecdb5d056eac7151d4e7c8dfdaa8c2eac55b9d599212b8cacd3e589d801",
+      "size_bytes": 8156664,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2020q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2021q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:11.467278+00:00",
+      "sha256": "f12f1b9c35eb24d32002faf4f4f85ea7c794f3c2e53b521ccccdd0679e9eeb41",
+      "size_bytes": 14978443,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2021q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2021q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:12.507412+00:00",
+      "sha256": "6b3f67315265e4483c5f2567680de419a26c179d67e744abde484c88802b791e",
+      "size_bytes": 6766056,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2021q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2021q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:13.170870+00:00",
+      "sha256": "430316e3d5701678faf064e796c992798709e712aa3f9688bf2f593f12efbd8e",
+      "size_bytes": 4858022,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2021q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2021q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:14.491461+00:00",
+      "sha256": "5e6d78a17e4b4d50891188a11ac448282e75ead23f10ff5b8d5c61ba9dcef0f7",
+      "size_bytes": 8346446,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2021q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2022q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:16.918981+00:00",
+      "sha256": "52338268929ea0c7c8a0570406c9234ba93f49237bf1f125913a0fd3f62b27c3",
+      "size_bytes": 14986237,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2022q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2022q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:17.935985+00:00",
+      "sha256": "79c4ee177387accdb12f8de97c516da14a2984976a5d119a10507234685c7ce7",
+      "size_bytes": 7017193,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2022q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2022q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:18.707655+00:00",
+      "sha256": "34fbeabd5ab77f618e82e708bdb4b301ad4a6c3c86a95163f8702235e3c67320",
+      "size_bytes": 5296909,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2022q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2022q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:20.121758+00:00",
+      "sha256": "ad8f0bcda725fe9f4ebdb256b2edb68b3f410ef61ca47e100fa0f5205f473896",
+      "size_bytes": 8893904,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2022q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2023q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:22.490929+00:00",
+      "sha256": "a2c96a7966d1c535c2e9769a1d0b9b5282ab360c406b7a119ae050c0b73bd7cc",
+      "size_bytes": 15007931,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2023q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2023q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:23.907455+00:00",
+      "sha256": "2f3939ed3d825aa59d529d2a1f20e29325f343c703b048034110fed77da21d1a",
+      "size_bytes": 9355383,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2023q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2023q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:24.826348+00:00",
+      "sha256": "6b837ca504f689898f3fda3eb501dd3ac0b839540c0563436340d1c0c365521e",
+      "size_bytes": 5581828,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2023q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2023q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:26.261062+00:00",
+      "sha256": "a17231500c950e9b996ddae0f2e9d66edb4131fdf8297e2131bc906433d765a2",
+      "size_bytes": 9618041,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2023q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2024q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:28.925329+00:00",
+      "sha256": "82a1e88ee5963e9f4eecdbf995b15eb5fb61b9fbc249f12ed99c1340f6c05b48",
+      "size_bytes": 16832357,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2024q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2024q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:30.208445+00:00",
+      "sha256": "b8d3893f713b6a54ea51838be007e4b365f6651beb4268b4bde97ac222908adb",
+      "size_bytes": 8783269,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2024q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2024q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:31.277665+00:00",
+      "sha256": "b634061c1e2df36851cc8e360fe6b8072cf3b940654dff1406350805ea958129",
+      "size_bytes": 6095721,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2024q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2024q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:32.674480+00:00",
+      "sha256": "f9e1cdfc5b702886b74b080e11307c5768970d9b844d0eab5272d5c8a2b0354b",
+      "size_bytes": 9749913,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2024q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2025q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:40:31.628145+00:00",
+      "sha256": "ee6f1d6081b420f11f8742c68c75fc3804160f42c13b3d5d4136e44e8d7ff4b1",
+      "size_bytes": 16491772,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2025q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2025q2_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:34.483199+00:00",
+      "sha256": "4b537576dec6d8656f82dcfc6bbc8d295eaa0f82c9b8aa4b19dbf32024ba8765",
+      "size_bytes": 11576968,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2025q2_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2025q3_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:35.451250+00:00",
+      "sha256": "1317f2bc2f51cc5d5e9f5d27d5e3c944afbbaa1acaf259b61a51ef5adbf597ff",
+      "size_bytes": 5977881,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2025q3_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2025q4_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:36.544489+00:00",
+      "sha256": "edbd91ac464203625dda4f00ec07083d06ebbf5f04194673b13a3362ee1c1476",
+      "size_bytes": 7571694,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2025q4_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_ncen/2026q1_ncen.zip": {
+      "recorded_at": "2026-11-26T05:59:39.391543+00:00",
+      "sha256": "3b791cdfa9c497157468a26764d508cd0a5723056c5ba75a9809bf80db9ef9fd",
+      "size_bytes": 16365257,
+      "source": "https://www.sec.gov/files/dera/data/form-n-cen-data-sets/2026q1_ncen.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_nport/2020q1_nport.zip": {
+      "recorded_at": "2026-11-26T05:39:21.969617+00:00",
+      "sha256": "4763fe2a71c67bd95934d8a961b88d29d0726e8ee7d1d0f57de9bddb2b087dbd",
+      "size_bytes": 340462382,
+      "source": "https://www.sec.gov/files/dera/data/form-n-port-data-sets/2020q1_nport.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/sec_nport/2024q4_nport.zip": {
+      "recorded_at": "2026-11-26T05:40:27.845422+00:00",
+      "sha256": "449963cd187fc40774dd947c6302863c9d958369f747b196d957eab999501465",
+      "size_bytes": 406008057,
+      "source": "https://www.sec.gov/files/dera/data/form-n-port-data-sets/2024q4_nport.zip",
+      "zip_integrity_ok": true
+    },
+    "data/raw/ziplime_nport/LICENSE": {
+      "recorded_at": "2026-11-26T05:36:01.722883+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5f1275f2b814b01c76c6cbdd3c94e7897d56ee9aa3afc8cebff8a4566f4ac4cf",
+      "size_bytes": 11337,
+      "source": "hf://ZipLime/fund-holdings-nport/LICENSE"
+    },
+    "data/raw/ziplime_nport/NOTICE": {
+      "recorded_at": "2026-11-26T05:36:02.118271+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "67f801872b389e40143b0e03e61b990469d7f113cce41dab5a10c888ac4e7d41",
+      "size_bytes": 718,
+      "source": "hf://ZipLime/fund-holdings-nport/NOTICE"
+    },
+    "data/raw/ziplime_nport/README.md": {
+      "recorded_at": "2026-11-26T05:36:02.511193+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "cdd394824d5eb2387c055ac465b3af74bd6dbe29a59ff757e11b32847af7b2ca",
+      "size_bytes": 6747,
+      "source": "hf://ZipLime/fund-holdings-nport/README.md"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2019q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:04.279483+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2c144445f4f57fef53d945789dc325a6c04ede266cb94d115ac170127d75c807",
+      "size_bytes": 481450,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2019q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2020q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:05.351912+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "23c13246deb1c95f80f6bff3146540de3935f3c17c3a808fd31fff3aa64c21fb",
+      "size_bytes": 593330,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2020q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2020q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:06.424482+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ba77dd3c43b84689667db45b47068521729ed525467f1887886c5ee45b523da4",
+      "size_bytes": 647744,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2020q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2020q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:07.474129+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "734fe6d9f357e9e0a4b4615b5772d8d11511b381b3fd85db27502a0a9abcfc96",
+      "size_bytes": 659977,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2020q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2020q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:08.526161+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a87b8191d817fe3bfc27767db0458b88b1d9b80dbfd7988d90fd3101119a0aa0",
+      "size_bytes": 662813,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2020q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2021q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:09.580362+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5d9ec47e79d62e59134022e938cec90490887955860a0a61bfb2a88f0c31414a",
+      "size_bytes": 638085,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2021q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2021q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:10.641967+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "870d92dc96f3d8e6f94bfae6a70303e423434ec154209d96aa264ca092f6c8fd",
+      "size_bytes": 665596,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2021q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2021q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:11.668571+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e67d08a71956b34a20cbf109ef267190fd732c8893d36659b8598d56a270b32b",
+      "size_bytes": 658949,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2021q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2021q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:12.729581+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "428804c08c5b58f59385b61afd3c54185f9ca39cf9464c222efc13db53fb3e8c",
+      "size_bytes": 666678,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2021q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2022q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:13.803653+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9a87f67991e8b057e7d068ee83bded79ea5938a4bdb34f7a6274f598037be3c9",
+      "size_bytes": 657277,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2022q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2022q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:14.907018+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1edcbf5dbe895f0005778d72698ad1b356109cdae57c705064cb2e7831e908cb",
+      "size_bytes": 681384,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2022q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2022q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:15.942302+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "672c56c076f313e823f2eeded13320481d674eb95137b1dac4b66f4066be364e",
+      "size_bytes": 678238,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2022q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2022q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:16.997715+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "940e9541a4a272a91a54552d82de6e97580760015838d51e757387274f0390af",
+      "size_bytes": 675054,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2022q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2023q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:18.069166+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6f46d4f778016c9fb58fcdc00cd78db2a27d90125b57a49d5151e46932ecde1a",
+      "size_bytes": 669129,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2023q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2023q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:19.099352+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "cc5bf95af492d92746137eed61947f322c44100ea386b7f438c1a465a4c6bd52",
+      "size_bytes": 694479,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2023q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2023q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:20.159005+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b1a550b856f7e35cdb621f6e7e0670d23ddf110efa0daba8a93db7c91251ffe2",
+      "size_bytes": 688473,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2023q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2023q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:21.227002+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ca03e172a895d6889791a18d7fb338ff3ab7f2556079a857cb408250247a1549",
+      "size_bytes": 684498,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2023q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2024q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:22.269789+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "58c3913008f6be4f6a808724132c60b0fa134f0a365e17dcbca506b0d8cb3cc2",
+      "size_bytes": 669016,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2024q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2024q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:23.318230+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3f8413aac637c4090d8df93b792527480137c0134d78778933c96a5322a4bf49",
+      "size_bytes": 696582,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2024q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2024q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:24.392821+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "11efd5058e89f3891cc0b0de59d8359bb7d155aa96d0c63e2aa7964564ce017e",
+      "size_bytes": 698046,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2024q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2024q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:25.432602+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "492f99dbd2537a010adcdc65499a608a67890e08b80d70ccd60d4b44d43da586",
+      "size_bytes": 681455,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2024q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2025q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:26.487637+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c2e2b5026171e85fb0493e5032314f0203700cdd3a058a8d25503fe5bc4a9618",
+      "size_bytes": 681339,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2025q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2025q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:27.561959+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "277d79881da09a5bfb47622cf16b506029013e88d897c242fe28b67dbe1b81b8",
+      "size_bytes": 711458,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2025q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2025q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:28.651637+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "778e91e021da713b4b0a01eebd9898af5c8e9277e11ea152ec3eba9ab09dfc9e",
+      "size_bytes": 704150,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2025q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2025q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:29.704526+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "43963b3e38f6791fb50d185aa15631510a0de95c1b05bec630970f5ea967ae75",
+      "size_bytes": 710942,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2025q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/filings/kind=2026q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:30.776694+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "7015ed434147f688c5a6800af1457a1caf90d626809ebe7fdbe7f02f413bbef7",
+      "size_bytes": 706087,
+      "source": "hf://ZipLime/fund-holdings-nport/data/filings/kind=2026q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2019q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:31.861293+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e9c2ec26d64493c50a51cabd3583cb23a8960ed94a881d7001a4fff7fe9e8ddd",
+      "size_bytes": 839667,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2019q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2020q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:33.011709+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "25578cd25e904297136888a192790d74eac52e36a972e5a5cced1dea884ccb96",
+      "size_bytes": 1084732,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2020q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2020q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:34.103803+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "7ea1d85a1aa9e2982e850caa582c74f780f558cd1ff831e398bddd96ee6288b7",
+      "size_bytes": 1169922,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2020q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2020q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:35.187928+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "04873eeb216c7ba74070d831ef3c54a252c63684280a3d6f6b1f5c6a3267fec8",
+      "size_bytes": 1177773,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2020q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2020q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:36.241141+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b81aa27abc6acbe3449aedad2a059984a2d80fc0471ae09dc68f533fc59dd002",
+      "size_bytes": 1178041,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2020q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2021q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:37.341024+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6b69ba6b452fce1f074242552fe0fba153cb636147e7905d70d00138f8e12c77",
+      "size_bytes": 1150042,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2021q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2021q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:38.411784+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "cca8d57e4bc91ee6ed7dbca663ea434423f49d0a2147029461e9797a0af19ec4",
+      "size_bytes": 1190848,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2021q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2021q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:39.635718+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "4006c2082959117d037c398f2757c1957608e360d8c2d1a31a509009bfad41c6",
+      "size_bytes": 1158163,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2021q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2021q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:40.702701+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9b8b071836b0e0c75bfd4b1f6c920c11563b97e8feca5f258d89faace1b752a2",
+      "size_bytes": 1171382,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2021q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2022q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:41.771962+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a9593dc9249307b565716be56460fafbefeba58bb2e6f27a5c3b9c34221be6ee",
+      "size_bytes": 1192002,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2022q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2022q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:43.142547+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ca83db30e54cf85e004165a5c92bf410fde81e9cabce51e7334f9c7894819ec9",
+      "size_bytes": 1211679,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2022q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2022q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:44.238231+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b610000014af718b0a212e3cce191ea7f939491b039b4dfc582a17dd2b8f43d1",
+      "size_bytes": 1196547,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2022q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2022q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:45.316372+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "aef867f975ef872d02b78bdcb2aff205e978088a605b41a8467945d4f1746df3",
+      "size_bytes": 1182688,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2022q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2023q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:46.671407+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5a39505dc1991c595f48038d966581b7cbc1b631cc8081012e2a47e7113f836c",
+      "size_bytes": 1198551,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2023q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2023q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:47.828137+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e31b4d06da9b6532bb5762c555939682767c2ee93a2eef1e4c0c979ca4b2698a",
+      "size_bytes": 1218816,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2023q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2023q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:48.911843+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f9c84338676b4c57c3df296c84675eaabaf3061ff3701883be045e4f82fb801d",
+      "size_bytes": 1188790,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2023q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2023q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:49.971026+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2109e53401af77bfd28ac527d93fe7045c8ec0a4c18ddfdce51b2433133b52c4",
+      "size_bytes": 1186493,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2023q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2024q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:51.066080+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c0be2fe3a57eba9e8c71fdb60daac420374c02be59aed8268d45ac611c3eceba",
+      "size_bytes": 1189004,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2024q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2024q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:52.144302+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6b74ccad5f7afa872dcbaca81fa5f27d275dccda3fea396b3391fb954aabd581",
+      "size_bytes": 1219989,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2024q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2024q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:53.222382+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0f20eaefdd676a603e91671022d97b1bf7c594ec3821fce8e31326b5369b104b",
+      "size_bytes": 1205225,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2024q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2024q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:54.277708+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "cbc783c1ffab36271b62938c910b23fc68acbf5ee426845b2ed683b8132748c6",
+      "size_bytes": 1169411,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2024q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2025q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:56.041269+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ea524884a68c2edad58c36a27188886aca98339d27b232ccf652dfd90b0d25f1",
+      "size_bytes": 1200500,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2025q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2025q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:57.394139+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3747cd34f5d4c6abc130649f83ac91fb0421f2d12c2d5a16ef7118b86435367d",
+      "size_bytes": 1235952,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2025q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2025q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:58.710038+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "910c0f99bdf4c3bcfac20447246c551ce4e1ab67ec518f59242f330b46aca5fe",
+      "size_bytes": 1204053,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2025q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2025q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:36:59.848600+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b0c8e05b6d0669aadd2a0fe0e5b048b5d9057f632111911d591e7a4210d75562",
+      "size_bytes": 1206134,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2025q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/flows/kind=2026q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:01.515050+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a9658633a6bcf61713b7283a578fb8ff409db95c9c0b9a929970a9fa88040ae9",
+      "size_bytes": 1213507,
+      "source": "hf://ZipLime/fund-holdings-nport/data/flows/kind=2026q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2019q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:49:57.379435+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8bf2d9f0150a0e0011eaa0565bfdeaff4aae639a43e4c0f1e587fcee7fc0708e",
+      "size_bytes": 28693873,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2019q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2019q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:50:01.725042+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "84c3039358379aac9a8378f7d0531c1824fb5f07285ced0e82c124018fb0cd9c",
+      "size_bytes": 28103842,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2019q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2019q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:50:05.997015+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "669ea9626a7507b110eb4aa41876823d56bbf04b2ae4ab5e341e3e41b4245dbc",
+      "size_bytes": 26947900,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2019q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:05.412072+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3a9851ace07ab3936617ee353c20ea523c9036d6a5a0172d5fd9e645aae59487",
+      "size_bytes": 27986313,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:37:10.161123+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "41b1e9d7ca96e23746aab81cd51f214cbd3ba7793122abefce1d4d8bb0f68e1a",
+      "size_bytes": 28625140,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:37:14.300271+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "983473561e95dd2504077c361e305960f500dd263f3f60cb0c20d63b069e0210",
+      "size_bytes": 27648192,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:37:18.067572+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "538e734ab4f37258d9bad56752342a3c5131290f988db88d02b184b86b7d618f",
+      "size_bytes": 26270451,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:37:19.864452+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "4ee684fe29e2840138eb1d435b0e61ac34edab2c4c521e0dccb638abcf7c38d8",
+      "size_bytes": 10275269,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:50:10.404327+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8732a102e1ddfca0b71142bfac6dc20f8755e7c642bb81584e266cc636999770",
+      "size_bytes": 28276950,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:50:14.855823+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f0927374fc1d2eaf308bcee4be1b473890d87e9f9e385d7c51b9b4180967cf9e",
+      "size_bytes": 28883846,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:50:19.448338+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "bc4d92f1e88191fedb2b985b169aae78d1f6099d17ae4ce2b5e97e1ea52a3bf2",
+      "size_bytes": 29519620,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:50:23.972075+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "eb57185a5008499e3c92bf7a919714df1975b257a8e54a7492041f16d2d24da1",
+      "size_bytes": 29235383,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:50:25.593314+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "80ef723b8a5fd733930d26392a9421bac89213366bccbf40184703f96cc92f35",
+      "size_bytes": 2399325,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:50:29.224479+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "41562d1ba2df719bfa629050835bc0d0538bf4d83402325432c7638f1409fd53",
+      "size_bytes": 27904961,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:50:33.710766+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "06ecf1e16d1baa715c89d8af0101f46d84f10b6df7589151fde699c74feb63c1",
+      "size_bytes": 29045605,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:50:38.060262+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "4be57dff7f8ae4e767f1a59d5d9513f5935429605e8df7d1f2093e61c14fbd64",
+      "size_bytes": 27800146,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:50:42.232480+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9103aed04313ad87e2099fcb520d4b0f9a48b2350af0d356e6a3d958eaaf60fd",
+      "size_bytes": 22424651,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:50:44.869633+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "714091803533f8ee9258ba88ba68fbab6e2b4aed88a2dc95d2b96ad309211cd6",
+      "size_bytes": 16229064,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:50:49.383564+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "af4e684d1dd3489b6a8febefe3ebb54823fbd07716a941c70eecf4e2118e10fb",
+      "size_bytes": 28031698,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:50:53.882609+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "64bbfefa5824fbb9a9202287040374d5bc2b5db16d6e4d5fcc6252c650145789",
+      "size_bytes": 29245639,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:50:58.355927+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c07eaa42ead6cc01410fa6328f7951fec05d6ab2122d200c2612f43b3035ad92",
+      "size_bytes": 28503197,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:51:02.604672+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ca51d3a1874fc5721dbbbc2f8da5b58fd38defa7ea0c393245f2e8832e06c000",
+      "size_bytes": 27269957,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2020q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:51:04.456887+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b76da3dc92d4e2955a03b44bc5d118b576db4fb5f84cc045acc2ee4de0c0b96f",
+      "size_bytes": 11680711,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2020q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:51:08.626041+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "201070804409f6b5698d08e5ebe18c4e5f3bd4f08101af22fb3eaf19549ceac5",
+      "size_bytes": 28049184,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:51:13.129684+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e26d4508c8e96752c0fb8d3bb38004fe8dce8c7cda778a4422c1bf98f415010c",
+      "size_bytes": 28937092,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:51:17.373379+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6f13f9a75a9bdb13ffa83cdf663fbb444d633227d8c8e4df079b103476a2c320",
+      "size_bytes": 27563044,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:51:21.343067+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2de8e8f3c6d9f55485767724017c78085d5ce3f19917cab06a3de4b42c63d945",
+      "size_bytes": 25754504,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:51:22.791918+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "81e7a64c25119bd320561982c90ebd28b640692f22f0af608ffa941fd581e2d7",
+      "size_bytes": 7686496,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:51:26.839836+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1b2383ea426fd7a642aa965c130fab37916fe29a76ce83149eaf1707e65c5be6",
+      "size_bytes": 27871832,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:51:31.349592+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "d00af5a4b87d569d4259537f9e363eaeaa7d407c58605441c732544673f7c0af",
+      "size_bytes": 29016880,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:51:35.725286+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f6ea7fee1fa7fc99251ec4fa2c855065655397ad912b2385cdb28bf1a70bad5a",
+      "size_bytes": 28219266,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:51:40.321783+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6dde6b249408995899881bb8767d46ac104759c164027ac5043dfb8f033cebbf",
+      "size_bytes": 29676828,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:51:41.857660+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "209a43b31eff20f1bc7f6ddd2ce8d233bac11d5bffd0f0dafae371f2535f2480",
+      "size_bytes": 10085090,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:51:46.202360+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "95a743c04b4faece1fd23ae105f17b2c0a9ae1ae73732e057967c65d5579c391",
+      "size_bytes": 27943502,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:51:50.754019+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "efd04499a1e98f50678fa09422946e513a8a55631a57df59213639692d828d60",
+      "size_bytes": 29193275,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:51:55.178925+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5b861983f1c1c5521ba260f8a1236c78e4ceedded25af7ac47f688d1b84df595",
+      "size_bytes": 28358338,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:51:59.182093+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8394240edff884cf5b159a6ff3bfa987c98fa32815a7269df9b28061b0c8242d",
+      "size_bytes": 26301514,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:52:01.865261+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6d6fcbf3f17d6b10e01e0961fe4a3447392cfd36f25c6498b1bf3439fb461e7a",
+      "size_bytes": 16392004,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:52:06.202105+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a06c7967c5fc448b373670a8bbad76d6f7352ae50d3331d16fc096b9846c03a8",
+      "size_bytes": 27942272,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:52:10.762803+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fe73bae28b2c7d205f76f28e3368b4db5dded98d80ce229df60a6660ff8cfd68",
+      "size_bytes": 29142742,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:52:15.091270+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9a02ebc46a96f3d29055c1ed8d7ab263bcb0fcc32b54d71a01c35b03fdfca1d5",
+      "size_bytes": 28009324,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:52:19.766585+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "24f4712f7a39f40d22cecbaf0c0db1af30f29f481572496f55d748d0d666cabb",
+      "size_bytes": 30050949,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2021q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:52:21.992186+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1879347d289324c5a65904cae804633b2f6d96cd37147ac23e838b79262ac3ef",
+      "size_bytes": 14456728,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2021q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:52:26.376248+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "624b4db7adbb5976bd2685900d0c5981928727f4e466afa0a550c12849917852",
+      "size_bytes": 28011695,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:52:30.934705+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1dd942f968a8f0c8e601e4f4eb9bd13ab6aa37aff1d1256dd9d40633fd29b9a1",
+      "size_bytes": 29180224,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:52:35.374665+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fd24bbff029d56f9a544b4421230ff7e7492060d1355af9ef659cdac973ac59a",
+      "size_bytes": 28545009,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:52:37.910684+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fd8ce419a8558c0f6cfc55a26214c5d348faad94d7d6dc748ba0a3c3b3f8cab2",
+      "size_bytes": 16737769,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:52:40.394147+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "bde924ca29b4ef8717f721917cba04f9f564e4e3c6a0b1d0389abb81af94d13d",
+      "size_bytes": 16361895,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:52:43.408566+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c444ce97eac6b282316f36228a75e8c5d700ce5835b3857656441fc9b8097352",
+      "size_bytes": 19538199,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q1/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:52:44.843436+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b2bea734dd4f2c18ae8927bac982aa8a682a0228ffc0cac6f396d470a60fcab1",
+      "size_bytes": 9120865,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q1/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:52:49.154749+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "854df360386a04c47af95efe6cb9f70a53c1db30aa8c61c568ae68ba54b00c65",
+      "size_bytes": 27678401,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:52:53.696650+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8e0bd365d154c862f9d8f61ea9704736e0e5287b6e42ae0038f72d805a81de2d",
+      "size_bytes": 29164599,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:52:58.021070+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "354b7a2f7efb151bd4f372b6f4f61f15fd27655c86bbc78663def3d0db42c90b",
+      "size_bytes": 27907467,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:53:02.696081+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "461e77d8e73ddac28584a847bb41d77c77c07a6a48818c7bc761f2ad2d521bff",
+      "size_bytes": 30444702,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:53:07.275287+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3e4b899b520071b7baa8d5062db5c24b87fe78b3ee52ab422793f3ebd75c5642",
+      "size_bytes": 29452417,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q2/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:53:09.144203+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "204ec893ea6f4b50f2d3e29519e2fe3e6ac5653feadd3b450a410913de4155e3",
+      "size_bytes": 12279623,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q2/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:53:13.547419+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1a66cf3685d843a3af62b13126771938585bb16efdf103b6ecdbf4e42358e3c0",
+      "size_bytes": 27874555,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:53:18.022541+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "81559b0ddf7d80ebcd99f4357f5f781f893694407b6e7449505c40aea632f650",
+      "size_bytes": 29218232,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:53:22.349795+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f9132688e2c9cbe4dca902158f5591761d2caf24d81ba4c8c2d5547874477f9d",
+      "size_bytes": 27999385,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:53:24.380335+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8a4cae724bdc9823c1fa8e2206a6ff2838989be5f3228c99bb8749395d2b80e3",
+      "size_bytes": 13399726,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:53:26.360615+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "4638f3be6e3d16f242d347e504820fa276a8a96e3baa22d5513a9e4de39c0991",
+      "size_bytes": 12320990,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:53:27.745129+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1ca472cbca60ef8bb5249f3d263810ba85d60a7b317bcd285125fdf1e3fa5e55",
+      "size_bytes": 9354211,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:53:29.954052+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "36c99dc273a9f4608fda9324099abbade6cc9e2df18fd0c99fa174d9a4c2e894",
+      "size_bytes": 14953924,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00007.parquet": {
+      "recorded_at": "2026-11-26T05:53:32.180463+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "382530523533cb113f6bdf024d423372196ce8706057bb52cee90004f52367ad",
+      "size_bytes": 14555095,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00007.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00008.parquet": {
+      "recorded_at": "2026-11-26T05:53:33.655563+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3cd727c23381aabb007414bee6e09d23e0eda1062a36c84ce954753d94747234",
+      "size_bytes": 8819917,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00008.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00009.parquet": {
+      "recorded_at": "2026-11-26T05:53:37.579301+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fad36d3f63b0c0dd02d946a995a34d9c17cad13923bc04204995c02a267144ed",
+      "size_bytes": 24928074,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00009.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q3/part-00010.parquet": {
+      "recorded_at": "2026-11-26T05:53:38.624709+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0b9829ee3480259e7276c117eedd0e17a251094601624f91d13b383b0d2c1c40",
+      "size_bytes": 14078,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q3/part-00010.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:53:42.420396+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "29e385e7e454a6df8a92fcede1baac10ea2d1cb8e2f02f33dd2290c572ae4257",
+      "size_bytes": 28062259,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:53:46.949942+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ea6ff8501fd610f06ab53549fd7b1f147fd4750ba521c1aebc90fd6d21073830",
+      "size_bytes": 29229648,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:53:51.365369+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "d009efac82c8b20b58ac24e12d8d7843b3ac8fdf9370f734176018c723e95704",
+      "size_bytes": 28647465,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:53:56.149292+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ac37184eaae8ed4fca3a3c91c6a29ae7795670f54142eb88da4068e142e852bd",
+      "size_bytes": 30967232,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:54:00.626602+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8701f3ee928506a058173482d5f52606341562ebf249da0fbbf2623c52a21363",
+      "size_bytes": 29578738,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2022q4/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:54:01.978262+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "58fb4322569542d1e7f50544e656ce01188be0325a7d172ac709363f87793d1c",
+      "size_bytes": 7985029,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2022q4/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:54:06.306698+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5c7181a08f300b5ac05a50838da088dcdd38c11fd0d7ec00c0f503949c98f2b3",
+      "size_bytes": 28061118,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:54:10.807673+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b15bbf690a3bf70932a57cd66652f5433705f18c04151b433500c29087fc4d50",
+      "size_bytes": 29152579,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:54:15.259889+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ad69ec670e3b8be42790261c513a8ef4bb2a09c014f063a21233842df8860fb3",
+      "size_bytes": 28911880,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:54:17.943044+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "74fc8851fe405c7f12588ef6760c827b7da8dbde5f03089c772a6498c83f699f",
+      "size_bytes": 17391019,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:54:21.982266+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "26e595c4a83f263d6601b27dd5476940ddf2279e86b1469f083bddef245167b7",
+      "size_bytes": 26034534,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:54:25.754192+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "33ffc6b8dbfa4a87ab4918e059574b76198421354ea6817faf0aa0615f202e6e",
+      "size_bytes": 25036811,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q1/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:54:27.732175+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1ce95474ef7d7fb0d39e99eb51d998c5f6228090ef1875eab3f28d2852147df0",
+      "size_bytes": 8304683,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q1/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:54:31.293841+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6067f111e3eaba2f09871e12a5de0c3231405090d969cf0a445a483bb312171d",
+      "size_bytes": 27481981,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:54:35.816921+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b314e540632c897b6aecb07362bd1683b67711a41da20c82adeab6f369a77d98",
+      "size_bytes": 29065974,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:54:40.267747+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ccf7ab4d37573145481424080951fbf6f98fa25aa22eae2361acc5f05a20e034",
+      "size_bytes": 27705959,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:54:44.998706+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "aab56bfc7c800c19b1eee5b022e7590619cfe5506a1b06c2031966894cf6f894",
+      "size_bytes": 31118195,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:54:49.458302+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b3aa21b0eadadf7bb1bf865267ac792e1d0daebd2cc081a8a533ff2340307d95",
+      "size_bytes": 29041955,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q2/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:54:51.364210+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "930e65f10cca9b43b73b9dc0cb60ada9834e79a26169f91b1f06b24d929a673f",
+      "size_bytes": 12748310,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q2/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:54:55.807473+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fc703138c0b1def509b900e324d2629ca510ea767d94d1a41b0dc49cb524375d",
+      "size_bytes": 27914106,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:55:00.264705+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "92cea4ce735217f3c11feeeb902d9aca4b0e8251cfb929e9882650e1193b7ed2",
+      "size_bytes": 29198815,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:55:04.648120+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ba7da7c3d1621f0fb5f646be1cc501a75d6389052a48fd8eb69d30c7351d501d",
+      "size_bytes": 28266077,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:55:07.774617+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "70dd9518dd1207ac2d5a93442ea835e228620c3637cfb3c02d1751d328f1d1b5",
+      "size_bytes": 20293633,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:55:11.783245+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "25b3921970f8a9d3c1cb06db0e76a9fa8aa88d99c809ad23f85446179c87add9",
+      "size_bytes": 25962021,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q3/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:55:15.812066+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "331dc5d1af2641825ff9376a879d4f5103c5b7f7830700ca4edeebb0ca0419ba",
+      "size_bytes": 25933317,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q3/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:55:20.163433+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "058ce90f2d60c1d7a4f2f9d3061b6e8342ff6fddd14d1c950be6be1bfd86e96e",
+      "size_bytes": 27697794,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:55:24.644115+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8c021c8fab546da46924446558083be21d96ee6d38fe4ead84368be464f7539f",
+      "size_bytes": 29134286,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:55:28.936189+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "473666cfeff35b2b2a12c80a252eea2f3cc445d711bc9915d45e5d92a2c18f5c",
+      "size_bytes": 27814819,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:55:33.826855+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c88ff3dfd16982e33e4eb0a22aa6f77eccf454c46786e64b0125f58bda56ba82",
+      "size_bytes": 31468939,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:55:38.337880+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0ffbc003f633c85256fa77e63cc260ec73feab425be213a3519fa9964e0d5db7",
+      "size_bytes": 29074994,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2023q4/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:55:40.303435+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f5357d51b328d65d9b0a8394c0fbe058a63e4a2e7bd3bdf5c234aa1ff9d3d67a",
+      "size_bytes": 6901416,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2023q4/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:55:43.932546+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0350a043baad5cf3de71b779e86c5c46b278a7656ed4c0a0000a85fb496ac730",
+      "size_bytes": 28016570,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:55:48.445398+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "04a2ac965bfb2ce6e9f0549b1aa3b9bc40938861d724c15648155aa9b7f59acc",
+      "size_bytes": 29036205,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:55:52.850137+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e84987dae7865ab68d02d665a4e7702eea62c6356f0fa6cf4f6a153337204914",
+      "size_bytes": 28627880,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:55:54.907685+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "cfa0cd2c3aa153eeacbf2a08bb3270d03dbbe213d582806df59f52df20cb8a03",
+      "size_bytes": 13764267,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:55:58.750798+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3ba443154d8b2e36d4ce67d07c1776aa1c03225fbf5e8ab654f169bfffcd273f",
+      "size_bytes": 25274024,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:56:02.621152+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1558ecd54a2855535ac2097a112f5baf31f222830687558462c6ef0a9568cf0b",
+      "size_bytes": 25219249,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q1/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:56:03.896163+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "236de3defc224a32b391be6d9c44d0c5d2d3d30732552f5c86259d70ac26b752",
+      "size_bytes": 3223287,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q1/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:56:07.639117+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ddde6877ab2dda064c83010d4795b68766eae6d65975bc525866ffe9a6a9e50f",
+      "size_bytes": 27408929,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:56:12.136859+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2942047495650080f8aa2356f89e70b9df8d273e16abbd56a16b7813fde0fc8d",
+      "size_bytes": 29064246,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:56:16.389230+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2ffcaedd26c84cad11a695821c305552ec8aacc620bd060ba832a2be5d57f084",
+      "size_bytes": 27610778,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:56:19.560794+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "64c0eb1ed8d9bbe0797f88a0c0fe2712daad590e1571ae6a79d95bcf8333dc96",
+      "size_bytes": 20643509,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:56:23.845973+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "bcfe7e5a9cf7b6d053b0759e1f1fe709f5effc66524bec630b02ea96e27617de",
+      "size_bytes": 27650190,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:56:27.198439+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0b93a6ce6de6d20a068c29a0afcc255c39e495fa47d141d75a10c8874400594e",
+      "size_bytes": 22576244,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q2/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:56:30.327429+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ccdb83d66f88080b18ca84c00016a605a0af57c3d5be62c83bbeb3069c7e45b4",
+      "size_bytes": 20054870,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q2/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:56:34.615974+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ad548de90b2b5e960521b02c8a0000c3979303e9357757f164c84bcfd068b1a7",
+      "size_bytes": 27614445,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:56:39.168727+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "37afa097ea37fcdaed4a3c006a2a37a96d6481a5e64da4bfe95d6c396d7b7293",
+      "size_bytes": 29305538,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:56:43.599991+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "66b805aeefb41ad0bca967e1d19b93c3d65a6b68cfc15500b226ceb68409af9d",
+      "size_bytes": 27867927,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:56:46.613810+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f08b2b2993637a60dadb94a8bef1b942db473ae5316c574c4b39d264aac947e0",
+      "size_bytes": 20425253,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:56:50.712615+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9af76160b45b5410361ca12426d19e0a3827d2dc980317e074ec62bcd6527b65",
+      "size_bytes": 26187221,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:56:54.650600+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "208ecf33b9d349c951e2224a0d7489f552c5761ad4336351df3998f05b1f75e6",
+      "size_bytes": 25733603,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q3/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:56:56.006911+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0f22036f5a79ca845c82dd6d1fddaf2bcebf6a31d38906bdc1bad91dab484448",
+      "size_bytes": 3720839,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q3/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:24.035260+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2f4dddb77a0b9fadf55e19e194055f8d84e783f49b578a777656111a0c674419",
+      "size_bytes": 27821619,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:37:28.601696+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "17f5d87b53e978e83e55d27d15042c889cb9cd5f42dd36be6463e0d2db72fbdc",
+      "size_bytes": 29236247,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:37:32.957810+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "03ecfb4fafe3c79bb0dc1d8f1c87df4f25f7ed1fe19313a8eb61e865eaa1048a",
+      "size_bytes": 27902311,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:37:37.919296+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "917a66ee3286c98e15fd8e44fe7513bc86bdb0f0563f3bdf5493c9dadd60e79e",
+      "size_bytes": 31834559,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:37:42.566802+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "32e395eeccc6f779eb446b4d859ec51949e11cc32c0dbde5a9f7fac09a9475d0",
+      "size_bytes": 29691229,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2024q4/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:37:43.813631+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0369268bfb8383ac7ff9f3a6f8ca96af65d6c47d0d87e62421d1eb69f60eab8a",
+      "size_bytes": 3070475,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2024q4/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:56:59.768448+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0dcdc04efc2dced88424823eb78c144aa5ee054b5a88c2fe27b117cb2469a9ab",
+      "size_bytes": 27685956,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:57:04.338086+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "2735f05664f4801c7d626e2a5880e64b017d9fb9305bff53e95c8ecb28203df8",
+      "size_bytes": 29266244,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:57:08.653766+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "6b21bc227720378af6cb09a7a800b098bdfd8aaa0acb91108ba571beb7e1aef9",
+      "size_bytes": 27826336,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:57:11.883307+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "45689f283c9923f07a5de5c72767a86be16101572b039a097ed2b57c16d6a9bf",
+      "size_bytes": 21058579,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:57:15.894896+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "727d4c0a9509929bf31749b1918f2823fe6eefe1c19dd382bb069a1881bc8766",
+      "size_bytes": 25959002,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q1/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:57:19.782597+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3388bd98ad35da8ccc081285a23ce7f876b939a87e0b31f10a13787d0478dd28",
+      "size_bytes": 25178117,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q1/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:57:24.050082+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3a11e90eff25ee902033ca6797dd6da2550bafc42b8f52b8eb488342aaa745ca",
+      "size_bytes": 27582526,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:57:28.599606+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "205119dd10d8e4dc162769e9e1aabfda5e5ac4e77531c8bfea9edb9aa5aa77bf",
+      "size_bytes": 29280041,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:57:32.900802+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b8c1374aeda0784c80eb14bdbc993f0460a329c022280ecd585b787f52cc70fd",
+      "size_bytes": 27849996,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:57:37.616178+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8cf8ea9fd93baa5711d3b924ac52f36a94df40380bdc09592373c18fa4e65b7c",
+      "size_bytes": 30387920,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:57:42.175710+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ce76bf70d5b8c1c1267a65cceaccf2372cea9c1bbdb18c2a34a8861bb0fd4dc9",
+      "size_bytes": 29238309,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q2/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:57:44.130231+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a3e19f5344991034163600c5327cd9f5722d44b450656af98ebd2b616428b739",
+      "size_bytes": 13016988,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q2/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:57:50.460982+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5adfc1aab9d0b7c10db3339e532c59110d4f53605664f9a12bd033d18c4d8f5f",
+      "size_bytes": 27662431,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:57:55.014980+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0acae5324ee82721aa4fb68fce4895dab319def8fb0570a91ce760d6199ccfe8",
+      "size_bytes": 29326235,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:57:59.348683+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "571505d591f4286b16222a35d3464d3f043ab5a8e10747eb4476793eba1c4c41",
+      "size_bytes": 27866039,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:58:02.532914+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f8b068103282873c482d9f0bf23e90dfb4998266b0d840ed8d3c69d42ef58bd9",
+      "size_bytes": 20326977,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:58:06.230616+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "b862b1a11a0f11c97c673e25166140648b8f7e51d3dcd365513ebe442492a1ab",
+      "size_bytes": 24069284,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:58:10.178660+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "fed2b243f86d224242ae4a9985421c8671136b27a267c027dce56489813781ff",
+      "size_bytes": 25597559,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q3/part-00006.parquet": {
+      "recorded_at": "2026-11-26T05:58:11.378068+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "4511681c5adc4e10ac3daea569878befc259c78026b724b1aa0152f632ae0ca2",
+      "size_bytes": 923555,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q3/part-00006.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:58:14.979904+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "1a0c462a0c045c4da0297ef36d78995f7dd8a38841fc7e0a34b447684399c8fd",
+      "size_bytes": 27625879,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:58:19.541618+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3ed98aa212eeb8dc25f9f69192bcd237b3a69fdafe4de3934b7bd8d28202e621",
+      "size_bytes": 29308380,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:58:23.839003+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "3fbc0a54f1d8b68f737e23d75ef26493fc07946ca42dc6553c7dd6c3196bf211",
+      "size_bytes": 27818542,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:58:28.622467+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e8764914065919393633d3ce38c49dba84deb35ce5c0b2387497edc0aadd3959",
+      "size_bytes": 30982112,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:58:33.263010+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "11524023633bdc9c01267d452d81f756c3c075f5db78724a3340271036a5e330",
+      "size_bytes": 30056752,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2025q4/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:58:34.613531+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a364f461719fca23d75bb96368aee6ce93570417c1d86f90a56c307cfa4316ba",
+      "size_bytes": 3527153,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2025q4/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:58:38.315709+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "17303e7a578085119b754bd57e990f40c9ab3725f1aeeffd1f4e9b140b0e0464",
+      "size_bytes": 27431811,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:58:42.803330+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "25606bc25d662358c0ad31cabb38d48aaab91d497824a6e3170d4b0df75eced4",
+      "size_bytes": 29153999,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00001.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:58:47.109194+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "16ba980b1caa215d3776458afaf71674968e767b3bc0c2eb3eef3dcc378b30ca",
+      "size_bytes": 27635978,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00002.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00003.parquet": {
+      "recorded_at": "2026-11-26T05:58:50.388112+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "58effde17d917eb71c4a241d4003da6bf9f6afe3d4f9ce87819e0061a1d860d7",
+      "size_bytes": 21404441,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00003.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00004.parquet": {
+      "recorded_at": "2026-11-26T05:58:54.181581+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "47a8498977bf7fb2afe9cfca261e08166bc3b0d47938d911168dd301036dfd73",
+      "size_bytes": 24649033,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00004.parquet"
+    },
+    "data/raw/ziplime_nport/data/holdings/kind=2026q1/part-00005.parquet": {
+      "recorded_at": "2026-11-26T05:58:57.958507+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e46d4744de02b8a60c86b13735fd5d08a12284defe9f7a402836c6ebc86fada6",
+      "size_bytes": 24409054,
+      "source": "hf://ZipLime/fund-holdings-nport/data/holdings/kind=2026q1/part-00005.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2019q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:44.910462+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ebfcab74ee57099138fb5f672262d12f6a6c8bb747ef7bc5f4cade6ecc081476",
+      "size_bytes": 594852,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2019q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2020q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:46.053296+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "c73d1d2179efe0280000d134a765bfb7e596c292b0f0dc38f45279b85348a04f",
+      "size_bytes": 729633,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2020q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2020q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:47.100288+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "0b50a863462600736ec08cf2ca5a380e4d67813f976b0a181198125974b32402",
+      "size_bytes": 791546,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2020q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2020q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:48.165889+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "edf805fa330b5c50213334d18dff2a1a6c7a6565138e0bbf03a807a7c197956c",
+      "size_bytes": 781338,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2020q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2020q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:49.230396+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "d6bc5b8cc887e6bd31e96aa6f087bb830b6233603c2abbd4bf7cc6fdea2063f2",
+      "size_bytes": 801118,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2020q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2021q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:50.292458+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "7f85558a211fe94b045e41799264b7fa80e4068620453a52af0b7f5e7265a79e",
+      "size_bytes": 756163,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2021q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2021q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:51.352059+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "d2c17922a3ed6b4260706232ec4fa2b9ec17560c63729afdbe5ad6ee297c6a8e",
+      "size_bytes": 780247,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2021q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2021q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:52.413803+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "77b37361b49f1e25fb7f550c2127beef0fc2ceb7ea3610a1e09228065ef2f357",
+      "size_bytes": 756770,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2021q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2021q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:53.457763+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "9dbf23f2349f35523c90093ba5b1c696ebd0f837dd32472bbeaaf427c5510356",
+      "size_bytes": 772147,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2021q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2022q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:54.497259+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "e9ea928f567dd9d7921160c41782859d1977e07bc81f0f712ebbe298899ce502",
+      "size_bytes": 763970,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2022q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2022q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:55.552155+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "a94098b833d1406ea3b1e5d953e452bce53764e61be01f7ca8e41f3d607c08f0",
+      "size_bytes": 785274,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2022q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2022q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:56.621198+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "31c52e69e3726efaf72ab5103b3afa39610b0cd1cfd8e882cd6ba6da209011b3",
+      "size_bytes": 780521,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2022q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2022q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:58.016158+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "5bf8d9871990e282d80d4cb70c5436dbd7713acbb8fb1ab94f0d0847bf361fd1",
+      "size_bytes": 777543,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2022q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2023q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:37:59.067466+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8097520495893645886b06300f300b0ecb819f3202431313b6225b2983a28e47",
+      "size_bytes": 763170,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2023q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2023q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:00.141575+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "471fef2672457b32c6fd58493168956e44e32b3084bf680b04df16188c3237fd",
+      "size_bytes": 780268,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2023q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2023q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:01.419316+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "18df034d9a21dc9ab9ac2784a75b953a5c8983ff56616a24610f63fb844a9b9b",
+      "size_bytes": 763222,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2023q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2023q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:02.495106+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "12af7dd38d9c4898d66be3c82e045b197f7a57c4abe96e798d673e97d9f99e0a",
+      "size_bytes": 768989,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2023q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2024q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:03.560025+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "7eb3c9ee8739b069177222045abae70aab78a4c00f4099b27713005c8d287d6f",
+      "size_bytes": 743598,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2024q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2024q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:04.591456+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "8642905c7391740bc1331a901d70a5b16c6379f4a3a608b1a8950feaf21d4eb3",
+      "size_bytes": 755180,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2024q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2024q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:05.744397+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f7c86540ccef9f2a32f66702084e10640b6228a6ae76c9dd4e9b212e96817f49",
+      "size_bytes": 761324,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2024q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2024q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:06.812307+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f2c489c20d16b25aa7f674af4f0f3f3442354ab97499a887fefa16765ec76944",
+      "size_bytes": 722054,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2024q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2025q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:07.864411+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "afe2fafb33c7a76679a6fb477f9f99d3eff8f214690c65d1a58be969b5a91125",
+      "size_bytes": 732323,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2025q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2025q2/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:09.094095+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "597dc2f38548b732ef59514c360cc8db266a1dc4d463000ca2f16ddd53bb6d2a",
+      "size_bytes": 750244,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2025q2/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2025q3/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:10.237311+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "f037e3fd3c248a231dcb76d7af208082c0ce0ccd556126f5d907a14041772773",
+      "size_bytes": 736933,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2025q3/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2025q4/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:11.627234+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "904ff74b21fc6075d705e0cd2605cfb4d15a54c20e52f29950f989cbb440b58c",
+      "size_bytes": 733628,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2025q4/part-00000.parquet"
+    },
+    "data/raw/ziplime_nport/data/returns/kind=2026q1/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:12.753021+00:00",
+      "revision": "6aa8d40e1b061cc4e537d45478f7eb72e2604364",
+      "sha256": "ea55742a3135223cfbedb3cdb114cd088ff1e16da4a55182fe0df76412edf3e4",
+      "size_bytes": 724285,
+      "source": "hf://ZipLime/fund-holdings-nport/data/returns/kind=2026q1/part-00000.parquet"
+    },
+    "data/raw/ziplime_secmaster/LICENSE": {
+      "recorded_at": "2026-11-26T05:38:13.325611+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "5f1275f2b814b01c76c6cbdd3c94e7897d56ee9aa3afc8cebff8a4566f4ac4cf",
+      "size_bytes": 11337,
+      "source": "hf://ZipLime/security-master/LICENSE"
+    },
+    "data/raw/ziplime_secmaster/NOTICE": {
+      "recorded_at": "2026-11-26T05:38:13.721109+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "3d7bfbb8f8e1b580c0c7b315e277c52a0a1f0ea6100ccbc3b53168958d6d8454",
+      "size_bytes": 549,
+      "source": "hf://ZipLime/security-master/NOTICE"
+    },
+    "data/raw/ziplime_secmaster/README.md": {
+      "recorded_at": "2026-11-26T05:38:14.116019+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "3ae36abca41733e770d2390e18403c4e2ad937b0181ca8e1456498cebba67f95",
+      "size_bytes": 8962,
+      "source": "hf://ZipLime/security-master/README.md"
+    },
+    "data/raw/ziplime_secmaster/data/cusip_map/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:15.548828+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "8e0edd5ea14b1c06cf0b13f63e28d7a79f22b368d03829e7ab3def35cd9b040e",
+      "size_bytes": 1860131,
+      "source": "hf://ZipLime/security-master/data/cusip_map/part-00000.parquet"
+    },
+    "data/raw/ziplime_secmaster/data/identifiers/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:16.716700+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "e8d77e7fd0afc752a11d6aa6ee9731729fb1c4ba39a6a85b4d35d949341603a3",
+      "size_bytes": 1781690,
+      "source": "hf://ZipLime/security-master/data/identifiers/part-00000.parquet"
+    },
+    "data/raw/ziplime_secmaster/data/observations/part-00000.parquet": {
+      "recorded_at": "2026-11-26T05:38:21.923302+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "37f184e7ad0fed11e5f3a187189dc7556d771fdc09cfa811bd5aec75756406fa",
+      "size_bytes": 29425864,
+      "source": "hf://ZipLime/security-master/data/observations/part-00000.parquet"
+    },
+    "data/raw/ziplime_secmaster/data/observations/part-00001.parquet": {
+      "recorded_at": "2026-11-26T05:38:25.641807+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "70a571b0f70dde41dca7906c2c175ab1f5e74d1a07514d16f460a86876d8c673",
+      "size_bytes": 29930947,
+      "source": "hf://ZipLime/security-master/data/observations/part-00001.parquet"
+    },
+    "data/raw/ziplime_secmaster/data/observations/part-00002.parquet": {
+      "recorded_at": "2026-11-26T05:38:26.700019+00:00",
+      "revision": "020edda9cc5d37a03982b9e66ee9e6138526128b",
+      "sha256": "ec95264ad4b869afc7caa0d634e9c4fd8dc6c376b3a3804d4b8982f3f3ebf7f0",
+      "size_bytes": 847226,
+      "source": "hf://ZipLime/security-master/data/observations/part-00002.parquet"
+    }
+  },
+  "updated_at": "2026-11-26T05:59:39.394220+00:00"
+}

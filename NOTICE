@@ -1,0 +1,22 @@
+nport-panel — U.S. Passive Equity Fund Flows & Stock-Level Exposure Panel
+Copyright 2026 Mostafa Goudarzi
+
+This software is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream Data Sources & Attribution
+-----------------------------------
+1. U.S. Securities and Exchange Commission (SEC), Division of Economic and Risk
+   Analysis (DERA) — Form N-PORT Data Sets and Form N-CEN Data Sets.
+   Public SEC EDGAR filing content and DERA data sets are publicly available
+   and free to access and reuse (see SEC Webmaster FAQ). The SEC does not
+   endorse, certify, or verify this software or any derived dataset.
+
+2. ZipLime — US Fund and ETF Holdings (ZipLime/fund-holdings-nport, pinned at
+   revision 6aa8d40e1b061cc4e537d45478f7eb72e2604364) and US Security Master
+   (ZipLime/security-master, pinned at revision
+   020edda9cc5d37a03982b9e66ee9e6138526128b).
+   Copyright 2026 ZipLime. Both upstream datasets are distributed under the
+   Apache License, Version 2.0. nport-panel consumes only ZipLime's base
+   filings, holdings, flows, returns, cusip_map, identifiers, and observations
+   tables and builds its own clean-room point-in-time deduplication, N-CEN
+   eligibility, redemption sign normalization, and date-bounded issuer bridge.

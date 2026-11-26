@@ -1,0 +1,23 @@
+# Python / virtualenv / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# OS artifacts
+.DS_Store
+
+# Raw & interim data (reproducible via nport-panel download / build)
+data/raw/
+data/interim/
+
+# Released panel Parquets (published as GitHub Release assets, not committed to git)
+data/panel/*.parquet
+!data/manifest_sha256.json
+!data/panel/build_summary.json
+!data/panel/SHA256SUMS.txt

@@ -1,0 +1,559 @@
+{
+  "gate1": {
+    "pass": true,
+    "quarters": {
+      "2020q1": {
+        "pass": true,
+        "raw_accessions": 11260,
+        "zl_accessions": 11260,
+        "missing_accessions": 0,
+        "extra_accessions": 0,
+        "raw_holdings_rows": 4355921,
+        "zl_holdings_rows": 4355921,
+        "holdings_row_delta": 0,
+        "raw_zero_value_rows": 14985,
+        "zl_zero_value_rows": 14985,
+        "max_abs_diff_value_usd": 0.0,
+        "max_abs_diff_net_assets": 0.0,
+        "max_abs_diff_sales": 0.0,
+        "max_abs_diff_reinvestment": 0.0,
+        "max_abs_diff_redemption": 0.0,
+        "ret_rows": 92424,
+        "ret_keys_equal": true,
+        "max_abs_diff_class_return_pct": 0.0,
+        "ec_cusip9_valid_total": 1115002,
+        "ec_cusip9_mismatch": 0,
+        "ec_cusip9_match_pct": 100.0,
+        "ec_cusip_999999999_nulled": 523,
+        "ec_isin12_total": 1704086,
+        "ec_isin12_mismatch": 0,
+        "ec_isin12_match_pct": 100.0,
+        "dropped_any_flow_rows": 0,
+        "zl_fabricated_zero_net_flow_rows": 23
+      },
+      "2024q4": {
+        "pass": true,
+        "raw_accessions": 12772,
+        "zl_accessions": 12772,
+        "missing_accessions": 0,
+        "extra_accessions": 0,
+        "raw_holdings_rows": 5080041,
+        "zl_holdings_rows": 5080041,
+        "holdings_row_delta": 0,
+        "raw_zero_value_rows": 23651,
+        "zl_zero_value_rows": 23651,
+        "max_abs_diff_value_usd": 0.0,
+        "max_abs_diff_net_assets": 0.0,
+        "max_abs_diff_sales": 0.0,
+        "max_abs_diff_reinvestment": 0.0,
+        "max_abs_diff_redemption": 0.0,
+        "ret_rows": 91689,
+        "ret_keys_equal": true,
+        "max_abs_diff_class_return_pct": 0.0,
+        "ec_cusip9_valid_total": 1133541,
+        "ec_cusip9_mismatch": 0,
+        "ec_cusip9_match_pct": 100.0,
+        "ec_cusip_999999999_nulled": 1226,
+        "ec_isin12_total": 1765241,
+        "ec_isin12_mismatch": 0,
+        "ec_isin12_match_pct": 100.0,
+        "dropped_any_flow_rows": 0,
+        "zl_fabricated_zero_net_flow_rows": 59
+      }
+    }
+  },
+  "gate2": {
+    "pass": true,
+    "total_dedup_flow_rows": 962347,
+    "total_dedup_return_rows": 2391282,
+    "dup_flows": 0,
+    "dup_returns": 0,
+    "v500_classes": [
+      "C000007773",
+      "C000007774",
+      "C000092055",
+      "C000170274"
+    ],
+    "v500_max_pairwise_diff_bps": 1.6075419999999951,
+    "v500_monthly_spreads": [
+      {
+        "month_end": "2019-10-31",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.01607541999999995
+      },
+      {
+        "month_end": "2019-11-30",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.010803090000000015
+      },
+      {
+        "month_end": "2019-12-31",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.009772299999999845
+      },
+      {
+        "month_end": "2024-07-31",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.012280000000000069
+      },
+      {
+        "month_end": "2024-08-31",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.009130000000000305
+      },
+      {
+        "month_end": "2024-09-30",
+        "n_classes": 4,
+        "max_pairwise_diff_pct": 0.011800000000000033
+      }
+    ],
+    "tna_reconciliation": [
+      {
+        "fund": "XBI",
+        "fund_uid": "S000010018",
+        "window": "2019Q4 (filed 2020q1)",
+        "tna_prev": 3671641402.03,
+        "tna_curr": 4327960508.79,
+        "q_return_pct": 24.881313528000028,
+        "q_net_flow": -217351306.29000008,
+        "q_reinvestment": 0.0,
+        "err_nf_pct": 0.262932289793878,
+        "err_sr_pct": 0.262932289793878,
+        "pass": true
+      },
+      {
+        "fund": "XBI",
+        "fund_uid": "S000010018",
+        "window": "2024Q3 (filed 2024q4)",
+        "tna_prev": 7125551574.66,
+        "tna_curr": 7695292775.98,
+        "q_return_pct": 6.6532069792000215,
+        "q_net_flow": 110085254.94000006,
+        "q_reinvestment": 0.0,
+        "err_nf_pct": 0.1704376116669532,
+        "err_sr_pct": 0.1704376116669532,
+        "pass": true
+      },
+      {
+        "fund": "XLK",
+        "fund_uid": "S000006415",
+        "window": "2019Q4 (filed 2020q1)",
+        "tna_prev": 22405079921.62,
+        "tna_curr": 25996382639.38,
+        "q_return_pct": 14.3292852104,
+        "q_net_flow": 404802439.70000005,
+        "q_reinvestment": 0.0,
+        "err_nf_pct": 0.3144335786717105,
+        "err_sr_pct": 0.3144335786717105,
+        "pass": true
+      },
+      {
+        "fund": "XLK",
+        "fund_uid": "S000006415",
+        "window": "2024Q3 (filed 2024q4)",
+        "tna_prev": 70209793008.24,
+        "tna_curr": 70102028235.37,
+        "q_return_pct": -0.013064379999994102,
+        "q_net_flow": -74623891.20000005,
+        "q_reinvestment": 0.0,
+        "err_nf_pct": 0.07020431010763434,
+        "err_sr_pct": 0.07020431010763434,
+        "pass": true
+      },
+      {
+        "fund": "Vanguard 500",
+        "fund_uid": "S000002839",
+        "window": "2019Q4 (filed 2020q1)",
+        "tna_prev": 494063099617.32,
+        "tna_curr": 534918449316.4,
+        "q_return_pct": 9.059359436495274,
+        "q_net_flow": -2035073321.0100002,
+        "q_reinvestment": 1756037438.76,
+        "err_nf_pct": 0.32024942181229155,
+        "err_sr_pct": 0.03517838721859987,
+        "pass": true
+      },
+      {
+        "fund": "Vanguard 500",
+        "fund_uid": "S000002839",
+        "window": "2024Q3 (filed 2024q4)",
+        "tna_prev": 1175150264634.53,
+        "tna_curr": 1276968762417.14,
+        "q_return_pct": 5.8765635877351174,
+        "q_net_flow": 35149775232.1001,
+        "q_reinvestment": 4348298789.219999,
+        "err_nf_pct": 0.2755371975816738,
+        "err_sr_pct": 0.10335092988110049,
+        "pass": true
+      }
+    ]
+  },
+  "gate3": {
+    "pass": true,
+    "observations": [
+      {
+        "quarter": "2020q1",
+        "fund": "XBI",
+        "fund_uid": "S000010018",
+        "accession_number": "0001752724-20-040307",
+        "report_date": "2019-12-31",
+        "n_holdings": 128,
+        "sum_value_usd": 4698330305.46,
+        "sec_lending_cash_collateral_usd": 368737516.25,
+        "cash_not_reported": 0.0,
+        "total_assets": 4745371893.89,
+        "total_liabilities": 417411385.1,
+        "net_assets": 4327960508.79,
+        "raw_err_pct": 8.557605734104703,
+        "ex_sec_lending_collateral_err_pct": 0.037714771580862345,
+        "vs_total_assets_err_pct": 0.9913151062105302,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "XLK",
+        "fund_uid": "S000006415",
+        "accession_number": "0001752724-20-042744",
+        "report_date": "2019-12-31",
+        "n_holdings": 72,
+        "sum_value_usd": 26050981545.96,
+        "sec_lending_cash_collateral_usd": 61404474.5,
+        "cash_not_reported": 0.0,
+        "total_assets": 26108548761.07,
+        "total_liabilities": 112166121.69,
+        "net_assets": 25996382639.38,
+        "raw_err_pct": 0.210025015162264,
+        "ex_sec_lending_collateral_err_pct": 0.02617890348210497,
+        "vs_total_assets_err_pct": 0.22049182295355335,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "Vanguard 500",
+        "fund_uid": "S000002839",
+        "accession_number": "0001752724-20-043551",
+        "report_date": "2019-12-31",
+        "n_holdings": 523,
+        "sum_value_usd": 535926952862.76996,
+        "sec_lending_cash_collateral_usd": 212068900.76,
+        "cash_not_reported": 0.0,
+        "total_assets": 535244680268.64,
+        "total_liabilities": 326230952.24,
+        "net_assets": 534918449316.4,
+        "raw_err_pct": 0.1885340742422986,
+        "ex_sec_lending_collateral_err_pct": 0.1488889842232455,
+        "vs_total_assets_err_pct": 0.12746929008010136,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "SPY",
+        "fund_uid": "CIK:0000884394",
+        "accession_number": "0001752724-20-042737",
+        "report_date": "2019-12-31",
+        "n_holdings": 505,
+        "sum_value_usd": 307446473575.0101,
+        "sec_lending_cash_collateral_usd": 0.0,
+        "cash_not_reported": 1129616562.26,
+        "total_assets": 310634687220.07,
+        "total_liabilities": 3240091887.28,
+        "net_assets": 307394595332.79,
+        "raw_err_pct": 0.3843577025812697,
+        "ex_sec_lending_collateral_err_pct": 0.3843577025812697,
+        "vs_total_assets_err_pct": 0.6627067637625118,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "XBI",
+        "fund_uid": "S000010018",
+        "accession_number": "0001752724-24-264622",
+        "report_date": "2024-09-30",
+        "n_holdings": 147,
+        "sum_value_usd": 8291082068.459999,
+        "sec_lending_cash_collateral_usd": 593959842.75,
+        "cash_not_reported": 0.0,
+        "total_assets": 8291476643.29,
+        "total_liabilities": 596183867.31,
+        "net_assets": 7695292775.98,
+        "raw_err_pct": 7.742256335453403,
+        "ex_sec_lending_collateral_err_pct": 0.02377362087781723,
+        "vs_total_assets_err_pct": 0.004758800476392741,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "XLK",
+        "fund_uid": "S000006415",
+        "accession_number": "0001752724-24-264596",
+        "report_date": "2024-09-30",
+        "n_holdings": 73,
+        "sum_value_usd": 70191532575.94998,
+        "sec_lending_cash_collateral_usd": 100144368.5,
+        "cash_not_reported": 3049152.59,
+        "total_assets": 70209802593.18,
+        "total_liabilities": 107774357.81,
+        "net_assets": 70102028235.37,
+        "raw_err_pct": 0.1320268407345239,
+        "ex_sec_lending_collateral_err_pct": 0.010828324830389304,
+        "vs_total_assets_err_pct": 0.02167911613170262,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "Vanguard 500",
+        "fund_uid": "S000002839",
+        "accession_number": "0001752724-24-271113",
+        "report_date": "2024-09-30",
+        "n_holdings": 515,
+        "sum_value_usd": 1276328855780.98,
+        "sec_lending_cash_collateral_usd": 21703812.0,
+        "cash_not_reported": 1651025756.06,
+        "total_assets": 1278822892725.83,
+        "total_liabilities": 1854130308.69,
+        "net_assets": 1276968762417.14,
+        "raw_err_pct": 0.07918119453339065,
+        "ex_sec_lending_collateral_err_pct": 0.0774815592221151,
+        "vs_total_assets_err_pct": 0.0659208709497801,
+        "pass_ex_collateral": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "SPY",
+        "fund_uid": "CIK:0000884394",
+        "accession_number": "0001752724-24-264697",
+        "report_date": "2024-09-30",
+        "n_holdings": 504,
+        "sum_value_usd": 591427786375.2501,
+        "sec_lending_cash_collateral_usd": 0.0,
+        "cash_not_reported": 1655411004.87,
+        "total_assets": 593368681787.38,
+        "total_liabilities": 1880829664.35,
+        "net_assets": 591487852123.03,
+        "raw_err_pct": 0.26971733254772823,
+        "ex_sec_lending_collateral_err_pct": 0.26971733254772823,
+        "vs_total_assets_err_pct": 0.048112483186664785,
+        "pass_ex_collateral": true
+      }
+    ]
+  },
+  "gate4": {
+    "pass": true,
+    "fb_ok": true,
+    "goog_ok": true,
+    "acq_ok": true,
+    "rows": [
+      {
+        "quarter": "2020q1",
+        "fund": "XBI",
+        "report_date": "2019-12-31",
+        "rows_before": 123,
+        "rows_after": 123,
+        "fanout": 0,
+        "n_resolved": 123,
+        "vw_pct": 100.0,
+        "threshold_pct": 98.0,
+        "pass": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "XLK",
+        "report_date": "2019-12-31",
+        "rows_before": 67,
+        "rows_after": 67,
+        "fanout": 0,
+        "n_resolved": 67,
+        "vw_pct": 100.0,
+        "threshold_pct": 99.5,
+        "pass": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "Vanguard 500",
+        "report_date": "2019-12-31",
+        "rows_before": 478,
+        "rows_after": 478,
+        "fanout": 0,
+        "n_resolved": 477,
+        "vw_pct": 99.94417635138065,
+        "threshold_pct": 99.5,
+        "pass": true
+      },
+      {
+        "quarter": "2020q1",
+        "fund": "SPY",
+        "report_date": "2019-12-31",
+        "rows_before": 474,
+        "rows_after": 474,
+        "fanout": 0,
+        "n_resolved": 473,
+        "vw_pct": 99.92322390399843,
+        "threshold_pct": 99.5,
+        "pass": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "XBI",
+        "report_date": "2024-09-30",
+        "rows_before": 137,
+        "rows_after": 137,
+        "fanout": 0,
+        "n_resolved": 137,
+        "vw_pct": 100.0,
+        "threshold_pct": 98.0,
+        "pass": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "XLK",
+        "report_date": "2024-09-30",
+        "rows_before": 65,
+        "rows_after": 65,
+        "fanout": 0,
+        "n_resolved": 65,
+        "vw_pct": 100.0,
+        "threshold_pct": 99.5,
+        "pass": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "Vanguard 500",
+        "report_date": "2024-09-30",
+        "rows_before": 505,
+        "rows_after": 505,
+        "fanout": 0,
+        "n_resolved": 504,
+        "vw_pct": 99.9999999855992,
+        "threshold_pct": 99.5,
+        "pass": true
+      },
+      {
+        "quarter": "2024q4",
+        "fund": "SPY",
+        "report_date": "2024-09-30",
+        "rows_before": 476,
+        "rows_after": 476,
+        "fanout": 0,
+        "n_resolved": 476,
+        "vw_pct": 100.0,
+        "threshold_pct": 99.5,
+        "pass": true
+      }
+    ],
+    "spot_checks": {
+      "XBI_acquired_2019-12-31": [
+        {
+          "issuer_name": "Acceleron Pharma Inc",
+          "clean_cusip": "00434H108",
+          "resolved_cik": "0001280600",
+          "value_usd": 27148413.82
+        },
+        {
+          "issuer_name": "Alexion Pharmaceuticals Inc",
+          "clean_cusip": "015351109",
+          "resolved_cik": "0000899866",
+          "value_usd": 71060065.65
+        },
+        {
+          "issuer_name": "Arena Pharmaceuticals Inc",
+          "clean_cusip": "040047607",
+          "resolved_cik": "0001080709",
+          "value_usd": 36089505.66
+        },
+        {
+          "issuer_name": "Global Blood Therapeutics Inc",
+          "clean_cusip": "37890U108",
+          "resolved_cik": "0001629137",
+          "value_usd": 75011930.85
+        },
+        {
+          "issuer_name": "Immunomedics Inc",
+          "clean_cusip": "452907108",
+          "resolved_cik": "0000722830",
+          "value_usd": 66315291.88
+        },
+        {
+          "issuer_name": "Mirati Therapeutics Inc",
+          "clean_cusip": "60468T105",
+          "resolved_cik": "0001576263",
+          "value_usd": 83289434.16
+        },
+        {
+          "issuer_name": "Momenta Pharmaceuticals Inc",
+          "clean_cusip": "60877T100",
+          "resolved_cik": "0001235010",
+          "value_usd": 15833364.46
+        },
+        {
+          "issuer_name": "Portola Pharmaceuticals Inc",
+          "clean_cusip": "737010108",
+          "resolved_cik": "0001269021",
+          "value_usd": 39049531.2
+        },
+        {
+          "issuer_name": "Principia Biopharma Inc",
+          "clean_cusip": "74257L108",
+          "resolved_cik": "0001510487",
+          "value_usd": 13529345.28
+        },
+        {
+          "issuer_name": "Seattle Genetics Inc",
+          "clean_cusip": "812578102",
+          "resolved_cik": "0001060736",
+          "value_usd": 72800416.22
+        }
+      ],
+      "FB_2019-12-31": [
+        {
+          "issuer_name": "Facebook Inc.",
+          "clean_cusip": "30303M102",
+          "resolved_cik": "0001326801",
+          "value_usd": 9838233882.5
+        }
+      ],
+      "ALPHABET_2019-12-31": [
+        {
+          "issuer_name": "Alphabet Inc.",
+          "clean_cusip": "02079K107",
+          "resolved_cik": "0001652044",
+          "value_usd": 8001872169.12
+        },
+        {
+          "issuer_name": "Alphabet Inc.",
+          "clean_cusip": "02079K305",
+          "resolved_cik": "0001652044",
+          "value_usd": 7951367759.01
+        }
+      ]
+    },
+    "unmatched": {
+      "2020q1_Vanguard 500": [
+        {
+          "issuer_name": "First Republic Bank",
+          "clean_cusip": "33616C100",
+          "isin": "US33616C1009",
+          "issuer_lei": "YWC0TIKBQM2JV8L4IV08",
+          "value_usd": 285526705.05
+        }
+      ],
+      "2020q1_SPY": [
+        {
+          "issuer_name": "First Republic Bank/CA",
+          "clean_cusip": "33616C100",
+          "isin": "US33616C1009",
+          "issuer_lei": "YWC0TIKBQM2JV8L4IV08",
+          "value_usd": 226618952.85
+        }
+      ],
+      "2024q4_Vanguard 500": [
+        {
+          "issuer_name": "ABIOMED Inc",
+          "clean_cusip": null,
+          "isin": null,
+          "issuer_lei": "5493001EZN4ZTB4Z5887",
+          "value_usd": 183.6
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "nport-panel: U.S. Passive Equity Fund Flows & Stock-Level Exposure Panel (2020Q1–2025Q4)"
+message: "If you use this software or panel in academic research, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Goudarzi
+    given-names: Mostafa
+version: 0.1.0
+date-released: 2026-11-26
+license: Apache-2.0
+keywords:
+  - sec-nport
+  - sec-ncen
+  - passive-investing
+  - etf-flows
+  - mutual-fund-flows
+  - polars
+  - empirical-finance
+  - point-in-time

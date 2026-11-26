@@ -1,0 +1,12 @@
+{
+  "n_ncen_archives": 31,
+  "n_ncen_rows": 113795,
+  "n_quarters": 24,
+  "fund_quarter_panel_rows": 23803,
+  "fund_quarter_panel_realtime_rows": 18462,
+  "class_quarter_returns_rows": 33561,
+  "stock_passive_exposure_rows": 106673,
+  "stock_passive_exposure_realtime_rows": 100122,
+  "eligible_holdings_rows": 9660738,
+  "lei_fallback_map_rows": 4470
+}
