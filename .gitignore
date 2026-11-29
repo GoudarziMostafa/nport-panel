@@ -21,3 +21,6 @@ data/panel/*.parquet
 !data/manifest_sha256.json
 !data/panel/build_summary.json
 !data/panel/SHA256SUMS.txt
+
+# Generated static dashboard data bundle (reproducible via scripts/build_dashboard_data.py)
+site/data/

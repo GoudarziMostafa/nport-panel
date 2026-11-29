@@ -1,0 +1,1928 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>nport-panel — U.S. Passive Equity Fund Flows &amp; Stock Exposure | Mostafa Goudarzi</title>
+<meta name="description" content="Interactive research showcase for nport-panel: a clean-room quarterly panel of U.S. passive equity fund flows, share-class returns, and stock-level passive flow exposure (2020Q1–2025Q4) built from public SEC N-PORT and N-CEN filings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #131723;
+  --body: #333e55;
+  --secondary: #4e5971;
+  --rule: #c7cddb;
+  --rule-soft: #dfe3ee;
+  --pale-blue: #f1f3fb;
+  --cobalt: #2839c6;
+  --cobalt-soft: #eaeeff;
+  --crimson: #b4233c;
+  --crimson-soft: #fcecef;
+  --teal: #245772;
+  --sage: #325c4c;
+  --slate: #64728c;
+  --on-dark: #dde3ff;
+  --surface-indigo: #f2f4fe;
+  --heading-indigo: #35447c;
+  --surface-markets: #eff6fa;
+  --heading-markets: #245772;
+  --surface-sage: #f1f6f2;
+  --heading-sage: #325c4c;
+  --display-font: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body-font: "Instrument Sans", system-ui, -apple-system, sans-serif;
+  --mono-font: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --gutter: clamp(1.5rem, 5.28vw, 4.75rem);
+  --section-space: 3.625rem;
+}
+@media (max-width: 50rem) {
+  :root {
+    --gutter: clamp(1rem, 6.154vw, 1.5rem);
+    --section-space: 2.625rem;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--body);
+  font: 400 1.0625rem/1.4706 var(--body-font);
+  -webkit-font-smoothing: antialiased;
+}
+.skip-link {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--ink); color: var(--paper); padding: .5rem 1rem; z-index: 100;
+}
+.skip-link:focus { left: 1rem; top: 1rem; }
+a {
+  color: var(--cobalt);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .14em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 2px;
+}
+code {
+  font-family: var(--mono-font);
+  font-size: .86em;
+  background: rgba(19, 23, 35, .055);
+  padding: .1em .32em;
+  border-radius: 3px;
+  color: var(--ink);
+}
+.wrap {
+  width: min(100% - 2 * var(--gutter), 80.5rem);
+  margin-inline: auto;
+}
+
+/* Header matching goudarzi.me */
+.site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.75rem;
+  min-height: 3.25rem;
+  flex-wrap: wrap;
+}
+.brand-link {
+  color: var(--ink);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 2.75rem;
+}
+.brand-link:hover { text-decoration: underline; }
+.navigation {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+  row-gap: .25rem;
+}
+.navigation a {
+  color: var(--ink);
+  font-size: .875rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+.navigation a:hover { text-decoration: underline; }
+
+/* Bands & Typography */
+.band { padding-block: var(--section-space); }
+.band-alt { background: var(--pale-blue); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+h1, h2 {
+  font-family: var(--display-font);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+h1 {
+  font-size: clamp(3.5rem, 6.6vw, 5.75rem);
+  line-height: .86;
+  letter-spacing: -.011em;
+}
+.section-title {
+  font-size: clamp(2.35rem, 3.69vw, 3.25rem);
+  line-height: 1.02;
+  margin-bottom: .5rem;
+}
+h3 {
+  font-family: var(--body-font);
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  color: var(--ink);
+  margin: 0 0 .375rem;
+}
+h4 {
+  font-family: var(--body-font);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 .35rem;
+}
+p { margin: 0 0 .875rem; max-width: 70ch; }
+.eyebrow {
+  font-size: .8125rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  margin-bottom: .5rem;
+}
+.hero-sub {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: .75rem 0 .625rem;
+  max-width: 62ch;
+  line-height: 1.32;
+}
+.lede {
+  font-size: 1.0625rem;
+  color: var(--body);
+  max-width: 68ch;
+  margin-bottom: 1.125rem;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem 1.375rem;
+  font-size: .9375rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(max-content, 1.4fr) repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+  padding-block: 1.25rem;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  margin: 0;
+}
+.facts dt {
+  color: var(--secondary);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin-bottom: .2rem;
+}
+.facts dd {
+  margin: 0;
+  font-family: var(--display-font);
+  font-size: clamp(1.85rem, 2.7vw, 2.4rem);
+  line-height: 1.04;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 68rem) {
+  .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 38rem) {
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts dd { font-size: 1.65rem; white-space: normal; }
+}
+
+/* Panels & Controls */
+.section-head { margin-bottom: 1.5rem; }
+.section-head p { color: var(--body); margin-bottom: 0; }
+.card {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+  padding: 1.375rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.band:not(.band-alt) .card-tinted { background: var(--surface-markets); }
+.split-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+.split-stock {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+.split-2 > *, .split-stock > * { min-width: 0; }
+@media (max-width: 64rem) {
+  .split-2, .split-stock { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 36rem) {
+  .card { padding: 1rem; }
+  .seg button { font-size: .8rem; padding: .45rem .6rem; }
+}
+
+/* Segmented buttons & pills */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .625rem 1rem;
+  margin-bottom: 1rem;
+}
+.seg {
+  display: inline-flex;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  border-radius: .45rem;
+  overflow: hidden;
+}
+.seg button {
+  font: 500 .875rem/1.2 var(--body-font);
+  padding: .5rem .85rem;
+  border: 0;
+  background: transparent;
+  color: var(--body);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button:hover { background: var(--pale-blue); color: var(--ink); }
+.seg button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 600;
+}
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .5rem 0 1rem;
+}
+.pill {
+  font: 500 .8125rem/1.2 var(--body-font);
+  padding: .38rem .68rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+.pill:hover { border-color: var(--cobalt); color: var(--cobalt); }
+.pill[aria-pressed="true"], .pill.active {
+  background: var(--cobalt);
+  border-color: var(--cobalt);
+  color: var(--paper);
+  font-weight: 600;
+}
+.pill small { opacity: .82; font-weight: 400; }
+
+/* Form fields & Custom Combobox */
+.fld-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-size: .875rem;
+  font-weight: 500;
+  color: var(--secondary);
+}
+select, input[type="text"], input[type="search"], .cb input {
+  font: 500 .9375rem/1.3 var(--body-font);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: .45rem;
+  padding: .5rem .7rem;
+}
+select:hover, .cb input:hover { border-color: var(--secondary); }
+.cb { position: relative; width: 100%; }
+.cb label {
+  display: block;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: .28rem;
+}
+.cb-wrap { position: relative; }
+.cb input { width: 100%; padding-right: 2rem; }
+.cb-chev {
+  position: absolute;
+  right: .65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--secondary);
+  font-size: .8rem;
+}
+.listbox {
+  position: absolute;
+  z-index: 30;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  max-height: 320px;
+  overflow-y: auto;
+  margin: 0;
+  padding: .25rem 0;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: .5rem;
+  box-shadow: 0 12px 28px rgba(19, 23, 35, .14);
+}
+.listbox li { margin: 0; }
+.listbox button {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  width: 100%;
+  text-align: left;
+  padding: .55rem .8rem;
+  border: 0;
+  border-bottom: 1px solid var(--rule-soft);
+  background: transparent;
+  color: var(--ink);
+  font: 400 .875rem/1.35 var(--body-font);
+  cursor: pointer;
+}
+.listbox li:last-child button { border-bottom: 0; }
+.listbox button:hover, .listbox button.on { background: var(--pale-blue); }
+.listbox .lb-main { font-weight: 600; color: var(--ink); }
+.listbox .lb-sub { color: var(--secondary); font-weight: 400; }
+.listbox .lb-meta {
+  font-size: .78rem;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Sign Trap Bars & Big Stat */
+.big-stat {
+  font-family: var(--display-font);
+  font-weight: 700;
+  font-size: clamp(2.8rem, 5.2vw, 4.25rem);
+  line-height: .95;
+  margin: .5rem 0 .25rem;
+  font-variant-numeric: tabular-nums;
+}
+.big-stat.bad { color: var(--crimson); }
+.big-stat.good { color: var(--cobalt); }
+.verdict { font-size: .95rem; font-weight: 500; color: var(--ink); margin-bottom: 1rem; }
+.bar-row {
+  display: grid;
+  grid-template-columns: 10.5rem 5.4rem minmax(0, 1fr);
+  gap: .4rem .65rem;
+  align-items: center;
+  margin: .52rem 0;
+}
+.bar-num {
+  font-size: .84rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--ink);
+  white-space: nowrap;
+}
+@media (max-width: 36rem) {
+  .bar-row { grid-template-columns: 1fr auto; gap: .2rem .5rem; }
+  .bar-row .track { grid-column: 1 / -1; }
+}
+.bar-lab { font-size: .84rem; font-weight: 500; color: var(--secondary); }
+.track {
+  position: relative;
+  height: 1.55rem;
+  background: var(--pale-blue);
+  border-radius: .25rem;
+  border: 1px solid var(--rule-soft);
+}
+.track::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -2px;
+  bottom: -2px;
+  width: 1.5px;
+  background: var(--ink);
+  z-index: 2;
+}
+.fill { position: absolute; top: 0; bottom: 0; transition: width .24s ease; }
+.fill.pos { left: 50%; border-radius: 0 .2rem .2rem 0; }
+.fill.neg { right: 50%; border-radius: .2rem 0 0 .2rem; }
+.fill.neu { background: #8e9cb8; }
+.fill.bad { background: rgba(180, 35, 60, .32); border-right: 2px solid var(--crimson); }
+.fill.neg.bad { border-right: 0; border-left: 2px solid var(--crimson); }
+.fill.good { background: rgba(40, 57, 198, .28); border-left: 2px solid var(--cobalt); }
+.fill.pos.good { border-left: 0; border-right: 2px solid var(--cobalt); }
+.bar-axis {
+  display: flex;
+  justify-content: space-between;
+  font-size: .75rem;
+  color: var(--secondary);
+  margin-left: 17.2rem;
+  margin-top: .15rem;
+}
+@media (max-width: 36rem) { .bar-axis { margin-left: 0; } }
+
+.mini-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+.mini-kpis b {
+  display: block;
+  font-family: var(--display-font);
+  font-size: 1.75rem;
+  line-height: 1.05;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.mini-kpis span {
+  display: block;
+  font-size: .8125rem;
+  line-height: 1.35;
+  color: var(--secondary);
+}
+
+/* SVG Charts */
+.chart { margin-top: .5rem; }
+.chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  touch-action: pan-y;
+  cursor: crosshair;
+  overflow: visible;
+}
+.tx { fill: var(--secondary); font-family: var(--body-font); font-size: 11px; font-variant-numeric: tabular-nums; }
+.gl { stroke: var(--rule-soft); stroke-width: 1; }
+.zl { stroke: var(--secondary); stroke-width: 1.25; }
+.ln { fill: none; stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
+.ln.s0 { stroke: var(--cobalt); }
+.ln.s1 { stroke: var(--crimson); stroke-dasharray: 6 4; }
+.pt { stroke-width: 2; }
+.pt.s0 { fill: var(--cobalt); stroke: var(--cobalt); }
+.pt.s1 { fill: var(--crimson); stroke: var(--crimson); }
+.pt.hol { fill: var(--paper); }
+.sl { stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.readout {
+  font-size: .9375rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: .5rem 0 .35rem;
+  min-height: 1.45em;
+  font-variant-numeric: tabular-nums;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+  font-size: .84rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin: .35rem 0;
+}
+.legend span { display: inline-flex; align-items: center; gap: .4rem; }
+.sw-line { display: inline-block; width: 20px; height: 0; border-top: 2.5px solid var(--cobalt); }
+.sw-line.dash { border-top: 2.5px dashed var(--crimson); }
+.sw-box { display: inline-block; width: 11px; height: 11px; border-radius: 2px; }
+
+/* Tables */
+.scroll { overflow-x: auto; }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .875rem;
+}
+th, td {
+  text-align: left;
+  padding: .52rem .65rem .52rem 0;
+  border-bottom: 1px solid var(--rule-soft);
+  vertical-align: top;
+}
+th:last-child, td:last-child { padding-right: 0; }
+th {
+  font-size: .78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  color: var(--secondary);
+  border-bottom: 1px solid var(--rule);
+}
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kv-table td:first-child { color: var(--secondary); font-weight: 500; width: 42%; }
+.lb-table tbody tr { cursor: pointer; transition: background .12s; }
+.lb-table tbody tr:hover { background: var(--pale-blue); }
+.lb-table tbody tr.active { background: var(--cobalt-soft); }
+.pos-tx { color: var(--cobalt); font-weight: 600; }
+.neg-tx { color: var(--crimson); font-weight: 600; }
+.badge {
+  display: inline-block;
+  font-size: .73rem;
+  font-weight: 600;
+  padding: .14rem .42rem;
+  border-radius: 4px;
+  background: var(--pale-blue);
+  border: 1px solid var(--rule);
+  color: var(--secondary);
+  white-space: nowrap;
+}
+.badge-hybrid {
+  background: var(--surface-markets);
+  border-color: #9dc0d3;
+  color: var(--heading-markets);
+}
+.callout {
+  margin: .75rem 0;
+  padding: .75rem .95rem;
+  border-radius: .5rem;
+  border: 1px solid #9dc0d3;
+  background: var(--surface-markets);
+  font-size: .875rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.callout strong { color: var(--heading-markets); }
+.note {
+  font-size: .835rem;
+  line-height: 1.45;
+  color: var(--secondary);
+  margin-top: .75rem;
+  max-width: 76ch;
+}
+.edgar-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .35rem .55rem;
+  font-size: .78rem;
+  font-weight: 500;
+}
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--cobalt);
+  text-decoration: underline;
+  text-underline-offset: .14em;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Agenda-style 3-column verification cards matching goudarzi.me */
+.agenda-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+  margin-top: 1.75rem;
+}
+@media (max-width: 56rem) { .agenda-grid { grid-template-columns: 1fr; } }
+.agenda-col {
+  border: 1px solid var(--rule);
+  border-radius: .75rem;
+  padding: 1.375rem;
+}
+.agenda-col.indigo { background: var(--surface-indigo); }
+.agenda-col.indigo h3 { color: var(--heading-indigo); }
+.agenda-col.markets { background: var(--surface-markets); }
+.agenda-col.markets h3 { color: var(--heading-markets); }
+.agenda-col.sage { background: var(--surface-sage); }
+.agenda-col.sage h3 { color: var(--heading-sage); }
+.agenda-list {
+  list-style: none;
+  margin: .85rem 0 0;
+  padding: 0;
+}
+.agenda-list li {
+  border-top: 1px solid var(--rule);
+  padding-block: .7rem .45rem;
+  font-size: .9rem;
+  line-height: 1.42;
+}
+.agenda-list li b { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* Footer matching goudarzi.me */
+footer.contact {
+  background: var(--body);
+  color: var(--on-dark);
+  padding-block: 3rem;
+}
+footer.contact h2 { color: var(--paper); margin-bottom: .65rem; }
+footer.contact p { color: var(--on-dark); max-width: 72ch; }
+footer.contact a { color: var(--paper); font-weight: 600; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  margin: 1rem 0 1.25rem;
+  font-size: .95rem;
+}
+.footer-note {
+  font-size: .82rem;
+  color: var(--on-dark);
+  opacity: .88;
+  border-top: 1px solid rgba(221, 227, 255, .22);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+.err { color: var(--crimson); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fill { transition: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-link" href="https://goudarzi.me/">&larr; Mostafa Goudarzi</a>
+    <nav class="navigation" aria-label="Section navigation">
+      <a href="#sign-audit">Sign Audit</a>
+      <a href="#stock-exposure">Stock Exposure</a>
+      <a href="#fund-flows">Fund Flows</a>
+      <a href="#coverage">Market Coverage</a>
+      <a href="https://github.com/GoudarziMostafa/nport-panel">GitHub &nearr;</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Band 1: Hero -->
+  <section class="band">
+    <div class="wrap">
+      <div class="eyebrow">Open Research Data &middot; SEC Form N-PORT &amp; N-CEN</div>
+      <h1>nport-panel</h1>
+      <p class="hero-sub">U.S. Passive Equity Fund Flows, Share-Class Returns &amp; Stock-Level Flow Exposure (2020Q1&ndash;2025Q4)</p>
+      <p class="lede">A reproducible, clean-room Python/Polars pipeline that turns raw public SEC filings into an analysis-ready passive equity panel&mdash;with strict point-in-time cutoffs, five-tier dated issuer linking, and zero WRDS, CRSP, or Morningstar dependencies.</p>
+      <div class="hero-links">
+        <a href="https://github.com/GoudarziMostafa/nport-panel">Repository (Apache-2.0) &nearr;</a>
+        <a href="https://github.com/GoudarziMostafa/nport-panel/releases/tag/v0.1.0">Download v0.1.0 Parquet Release (19.5 MB) &nearr;</a>
+        <a href="https://github.com/GoudarziMostafa/nport-panel/blob/v0.1.0/docs/DATA_DICTIONARY.md">Data Dictionary &nearr;</a>
+        <a href="https://github.com/GoudarziMostafa/nport-panel/blob/v0.1.0/reports/panel_validation.md">Phase 4 Audit Report &nearr;</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Passive fund-quarters</dt><dd>23,803</dd></div>
+        <div><dt>Distinct passive funds</dt><dd>1,366</dd></div>
+        <div><dt>Lagged AUM (2020Q1 &rarr; 2025Q4)</dt><dd>$5.34T &rarr; $12.67T</dd></div>
+        <div><dt>Stock-quarter exposure rows</dt><dd>106,673</dd></div>
+        <div><dt>Resolved U.S. SEC issuers</dt><dd>6,236</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Band 2: Multi-Fund Sign-Bug Audit -->
+  <section class="band band-alt" id="sign-audit" aria-labelledby="h-sign">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Why Raw SEC Filings Mislead</div>
+        <h2 class="section-title" id="h-sign">One filing, two opposite answers</h2>
+        <p>Of <strong>977,583</strong> non-null monthly N-PORT redemption rows (2019Q4&ndash;2026Q1), <strong>190,264 (19.46%)</strong>&mdash;across BlackRock iShares, State Street SPDR, T.&nbsp;Rowe Price, Goldman Sachs, and Pacer&mdash;report <code>REDEMPTION_FLOW</code> as a negative number instead of a positive outflow magnitude. Computing <code>sales + reinvestment &minus; redemption</code> at face value turns redemptions into phantom inflows.</p>
+      </div>
+
+      <div class="pills" id="sign-pills" role="group" aria-label="Affected fund examples"></div>
+
+      <div class="split-2">
+        <div class="card">
+          <div class="toolbar" style="justify-content: space-between; margin-bottom: .5rem;">
+            <div class="seg" role="group" aria-label="Redemption sign handling">
+              <button type="button" data-sm="raw" aria-pressed="true">As reported in N-PORT</button>
+              <button type="button" data-sm="norm" aria-pressed="false">Sign-normalized</button>
+            </div>
+            <label class="fld-inline">Quarter <select id="sign-q"></select></label>
+          </div>
+
+          <h3 id="sign-fund-title" style="margin-top:.5rem;">SPDR S&amp;P MidCap 400 ETF Trust (MDY)</h3>
+          <div id="sign-net" class="big-stat bad" aria-live="polite">+$18.27B</div>
+          <p id="sign-verdict" class="verdict"></p>
+
+          <div id="sign-bars"></div>
+          <div class="bar-axis" aria-hidden="true"><span>&larr; Outflow</span><span>Inflow &rarr;</span></div>
+
+          <div class="mini-kpis">
+            <div>
+              <b id="sign-err">&mdash;</b>
+              <span>Flow vs. ending fund assets mismatch (% of lagged NAV)</span>
+            </div>
+            <div>
+              <b id="sign-stock-val">&mdash;</b>
+              <span id="sign-stock-desc">Implied flow exposure in #1 equity holding</span>
+            </div>
+          </div>
+          <p class="note" id="sign-filing-note" style="margin-top:.85rem; margin-bottom:0;"></p>
+        </div>
+
+        <div class="card">
+          <h3>24-quarter flow history: raw vs. sign-normalized</h3>
+          <p class="note" style="margin-top:0;">Net flow as a percentage of lagged net assets (2020Q1&ndash;2025Q4). Click or scrub any quarter to inspect its filing breakdown on the left.</p>
+          <div class="legend">
+            <span><i class="sw-line dash"></i>As reported (un-normalized)</span>
+            <span><i class="sw-line"></i>Sign-normalized (<code>nport-panel</code>)</span>
+          </div>
+          <div id="sign-chart" class="chart"></div>
+          <p id="sign-chart-read" class="readout" aria-live="polite"></p>
+          <p class="note" style="margin-bottom:0;">Across all <strong>2,020</strong> calendar-FYE fund-quarters affected by negative redemptions, sign normalization cuts the median monthly-compounded TNA law-of-motion reconciliation error from <strong>19.68%</strong> to <strong>0.41%</strong> (and <strong>0.35%</strong> across the full panel).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 3: Stock-Level Exposure + Leaderboard + Attribution -->
+  <section class="band" id="stock-exposure" aria-labelledby="h-stock">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Stock-Level Panel &amp; Filing Trace</div>
+        <h2 class="section-title" id="h-stock">How passive flows reach individual stocks</h2>
+        <p>Explore quarterly passive fund flow pressure across <strong>6,286 U.S. issuers</strong>, rank the most exposed stocks in any quarter, and trace any stock-quarter directly down to its contributing passive funds and SEC EDGAR filings.</p>
+      </div>
+
+      <div class="toolbar" style="justify-content: space-between;">
+        <div class="seg" role="group" aria-label="Point-in-time vintage">
+          <button type="button" data-sv="first_published" aria-pressed="true">90-day vintage (default)</button>
+          <button type="button" data-sv="realtime_pre_quarter" aria-pressed="false">Quarter-start causal vintage</button>
+        </div>
+        <div class="pills" style="margin:0;" id="stock-spotlights" aria-label="Spotlight stocks">
+          <button type="button" class="pill active" data-cik="0001094285">TDY <small>README trace</small></button>
+          <button type="button" class="pill" data-cik="0001045810">NVDA</button>
+          <button type="button" class="pill" data-cik="0000320193">AAPL</button>
+          <button type="button" class="pill" data-cik="0001326801">META <small>FB&rarr;META CIK</small></button>
+          <button type="button" class="pill" data-cik="0001652044">GOOGL/GOOG <small>dual-class</small></button>
+        </div>
+      </div>
+
+      <div class="split-stock">
+        <!-- Left: Quarterly Stock Leaderboard -->
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; gap:.75rem; flex-wrap:wrap;">
+            <h3 style="margin-bottom:.25rem;">Quarterly stock leaderboard</h3>
+            <label class="fld-inline">Quarter <select id="lb-q"></select></label>
+          </div>
+          <div class="pills" id="lb-presets" style="margin:.35rem 0 .65rem;">
+            <button type="button" class="pill" data-q="2020Q1">2020Q1 COVID</button>
+            <button type="button" class="pill" data-q="2022Q2">2022Q2 Selloff</button>
+            <button type="button" class="pill" data-q="2024Q4">2024Q4 Inflows</button>
+            <button type="button" class="pill" data-q="2025Q4">2025Q4 Latest</button>
+          </div>
+          <div class="seg" role="group" aria-label="Leaderboard ranking metric" style="margin-bottom:.75rem; width:100%; display:grid; grid-template-columns:repeat(4,1fr);">
+            <button type="button" data-lbm="pct_out" aria-pressed="true">Outflow %</button>
+            <button type="button" data-lbm="pct_in" aria-pressed="false">Inflow %</button>
+            <button type="button" data-lbm="usd_out" aria-pressed="false">$ Outflow</button>
+            <button type="button" data-lbm="usd_in" aria-pressed="false">$ Inflow</button>
+          </div>
+          <p class="note" id="lb-filter-note" style="margin-top:0; margin-bottom:.5rem;"></p>
+          <div class="scroll">
+            <table class="lb-table" id="lb-tab" aria-label="Ranked stocks for selected quarter"></table>
+          </div>
+        </div>
+
+        <!-- Right: Stock Inspector & Fund Attribution -->
+        <div class="card">
+          <div class="cb" style="margin-bottom:1rem;">
+            <label for="sq">Search any of 6,286 issuers (ticker alias, historical ticker, name, or CIK)</label>
+            <div class="cb-wrap">
+              <input id="sq" type="text" role="combobox" aria-expanded="false" aria-controls="sres" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Type ticker (e.g. NVDA, FB, TDY), company name, or CIK…">
+              <span class="cb-chev" aria-hidden="true">&#9662;</span>
+            </div>
+            <ul id="sres" class="listbox" role="listbox" hidden></ul>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:baseline; gap:.75rem; flex-wrap:wrap;">
+            <h3 id="s-title">Loading issuer&hellip;</h3>
+            <label class="fld-inline">Inspect quarter <select id="s-q"></select></label>
+          </div>
+          <p class="note" id="s-aliases" style="margin-top:0; margin-bottom:.35rem;"></p>
+
+          <div id="s-chart" class="chart"></div>
+          <p id="s-read" class="readout" aria-live="polite"></p>
+
+          <div class="scroll" style="margin-top:.5rem;">
+            <table class="kv-table" id="s-tab"></table>
+          </div>
+
+          <div style="margin-top:1.35rem; padding-top:1.1rem; border-top:1px solid var(--rule);">
+            <h4 id="s-attrib-title">Top contributing passive funds &amp; SEC EDGAR trace</h4>
+            <p class="note" style="margin-top:0; margin-bottom:.5rem;">Each fund&rsquo;s lagged portfolio weight (<i>w</i><sub><i>f,i,q</i>&minus;1</sub>) times its quarterly net flow (net_flow<sub><i>f,q</i></sub>), summed across funds with full 3-month flows by day 90.</p>
+            <div class="scroll">
+              <table id="s-attrib-tab"></table>
+            </div>
+          </div>
+
+          <p class="note" style="margin-bottom:0;">Estimated passive flow exposure measures &sum;<sub><i>f</i></sub> <i>w</i><sub><i>f,i,q</i>&minus;1</sub> &middot; net_flow<sub><i>f,q</i></sub>; it does not establish the shares any fund traded during the quarter (including in-kind creations/redemptions). The 90-day vintage uses filings through <code>q_end + 90d</code> and &plusmn;200-day bounded security-master spans; the quarter-start vintage bounds holdings, N-CEN eligibility, and issuer links strictly on or before <code>q_start</code>. Ticker labels are a retrospective search aid; all joins use <code>issuer_cik</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 4: Fund Flow Comparison -->
+  <section class="band band-alt" id="fund-flows" aria-labelledby="h-fund">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Fund-Level Panel (1,366 Funds)</div>
+        <h2 class="section-title" id="h-fund">Compare passive funds across structures</h2>
+        <p>Compare quarterly flows, returns, and asset reconciliation across standalone N-1A ETFs, Vanguard-style multi-class hybrid series, index mutual funds, and recovered UIT ETFs (<code>SPY</code>, <code>QQQ</code>, <code>DIA</code>, <code>MDY</code>).</p>
+      </div>
+
+      <div class="pills" id="fund-presets" aria-label="Preset fund comparisons">
+        <button type="button" class="pill active" data-fa="CIK:0000884394" data-fb="S000004310">SPY vs. IVV <small>S&amp;P 500 ETFs</small></button>
+        <button type="button" class="pill" data-fa="S000002839" data-fb="S000004310">VOO/VFFSX vs. IVV <small>Vanguard hybrid series</small></button>
+        <button type="button" class="pill" data-fa="CIK:0001067839" data-fb="S000069448">QQQ vs. QQQM <small>Nasdaq-100</small></button>
+        <button type="button" class="pill" data-fa="S000004344" data-fb="S000004313">IWM vs. IJR <small>Small-cap</small></button>
+        <button type="button" class="pill" data-fa="S000002848" data-fb="S000006027">VTI/VITSX vs. FXAIX <small>Hybrid vs. Mutual fund</small></button>
+      </div>
+
+      <div class="card">
+        <div class="split-2" style="gap:1rem; margin-bottom:.85rem;">
+          <div class="cb">
+            <label for="fa">Fund A</label>
+            <div class="cb-wrap">
+              <input id="fa" type="text" role="combobox" aria-expanded="false" aria-controls="fa-l" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+              <span class="cb-chev" aria-hidden="true">&#9662;</span>
+            </div>
+            <ul id="fa-l" class="listbox" role="listbox" hidden></ul>
+          </div>
+          <div class="cb">
+            <label for="fb">Compare with Fund B</label>
+            <div class="cb-wrap">
+              <input id="fb" type="text" role="combobox" aria-expanded="false" aria-controls="fb-l" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+              <span class="cb-chev" aria-hidden="true">&#9662;</span>
+            </div>
+            <ul id="fb-l" class="listbox" role="listbox" hidden></ul>
+          </div>
+        </div>
+
+        <div class="toolbar" style="justify-content: space-between; margin-bottom:.35rem;">
+          <div class="legend" id="f-leg">
+            <span><i class="sw-line"></i><b id="la">SPY</b></span>
+            <span><i class="sw-line dash"></i><b id="lb">IVV</b></span>
+          </div>
+          <div style="display:flex; gap:.75rem; align-items:center; flex-wrap:wrap;">
+            <div class="seg" role="group" aria-label="Fund flow unit">
+              <button type="button" data-fm="pct" aria-pressed="true">% of lagged net assets</button>
+              <button type="button" data-fm="usd" aria-pressed="false">Dollar net flow ($)</button>
+            </div>
+            <label class="fld-inline">Quarter <select id="f-q"></select></label>
+          </div>
+        </div>
+
+        <div id="f-hybrid-note" class="callout" hidden></div>
+
+        <div id="f-chart" class="chart"></div>
+        <p id="f-read" class="readout" aria-live="polite"></p>
+        <p id="f-sum" class="note" style="margin-top:0; color:var(--body);"></p>
+
+        <div class="scroll" style="margin-top:.75rem;">
+          <table id="f-tab"></table>
+        </div>
+        <p class="note" id="f-msg" style="margin-bottom:0;">Hollow markers denote partial quarters (1 or 2 months of reported flows by day 90); gaps mean no flow months were available by day 90. Share classes are combined at the SEC series level. For ETFs, gross sales and redemptions reflect authorized-participant creation/redemption baskets, so evaluate net flow rather than gross turnover.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band 5: Market Coverage & Verification -->
+  <section class="band" id="coverage" aria-labelledby="h-aum">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Universe Scale &amp; Point-in-Time Discipline</div>
+        <h2 class="section-title" id="h-aum">Passive U.S. equity AUM ($5.34T &rarr; $12.67T) &amp; audit checks</h2>
+        <p>Decomposing total lagged net assets across legal vehicle structures in the 90-day vintage, alongside the strictly pre-quarter observable vintage (<code>filed_date &le; q_start</code>).</p>
+      </div>
+
+      <div class="card">
+        <div class="toolbar" style="justify-content: space-between; margin-bottom:.4rem;">
+          <div class="legend">
+            <span><i class="sw-box" style="background:#245772"></i>Vanguard-style Hybrid ETF+MF Series ($5.28T)</span>
+            <span><i class="sw-box" style="background:#2839c6"></i>Standalone N-1A ETFs ($3.61T)</span>
+            <span><i class="sw-box" style="background:#7d8ca8"></i>Standalone Mutual Funds ($2.66T)</span>
+            <span><i class="sw-box" style="background:#325c4c"></i>Recovered UIT ETFs ($1.12T)</span>
+            <span><i class="sw-line dash" style="border-color:#131723"></i>Quarter-start causal vintage</span>
+          </div>
+        </div>
+        <div id="a-chart" class="chart"></div>
+        <p id="a-read" class="readout" aria-live="polite"></p>
+        <p class="note" style="margin-bottom:0;">Values show lagged net assets summed across eligible U.S. passive equity funds (&ge;80% lagged U.S. equity share under SEC Rule 35d-1; leveraged/inverse, money-market, and fund-of-funds excluded via point-in-time N-CEN filings). Each multi-class hybrid series appears once.</p>
+      </div>
+
+      <div class="agenda-grid" aria-label="Pipeline verification invariants">
+        <article class="agenda-col indigo">
+          <h3>Zero Look-Ahead Replay</h3>
+          <p style="font-size:.92rem;">Every quarter-start portfolio weight, N-CEN eligibility flag, and causal issuer link is gated on or before <code>q_start</code>.</p>
+          <ul class="agenda-list">
+            <li><b>0 / 308,551</b> row differences when all post-<code>q_start</code> filings, FTD records, and observations are deleted and replayed.</li>
+            <li><b>0</b> Tier-5 LEI cross-panel look-ahead leaks across both vintages.</li>
+            <li><b>98.97%</b> value-weighted U.S. equity issuer resolution (90-day) and <b>98.80%</b> strictly causal (quarter-start).</li>
+          </ul>
+        </article>
+
+        <article class="agenda-col markets">
+          <h3>SEC Plumbing Safeguards</h3>
+          <p style="font-size:.92rem;">Six unit-tested N-PORT &amp; N-CEN data traps handled cleanly instead of silently corrupting flows or weights.</p>
+          <ul class="agenda-list">
+            <li><b>$1.12T</b> in 2025Q4 UIT ETF assets (<code>SPY</code>, <code>QQQ</code>, <code>DIA</code>, <code>MDY</code>) recovered despite null <code>series_id</code>.</li>
+            <li><b>0.35%</b> cross-panel median mismatch between reported flows and ending fund net assets.</li>
+            <li><b>42</b> multi-class hybrid ETF+MF series ($5.28T) explicitly flagged via <code>is_hybrid_etf_share_class</code>.</li>
+          </ul>
+        </article>
+
+        <article class="agenda-col sage">
+          <h3>Byte-Verified Reproducibility</h3>
+          <p style="font-size:.92rem;">Clean-room Apache-2.0 codebase audited against raw SEC DERA control archives.</p>
+          <ul class="agenda-list">
+            <li><b>278 / 278</b> upstream input files SHA-256 verified (31 SEC N-CEN ZIPs, 2 SEC N-PORT control ZIPs, ZipLime tables).</li>
+            <li><b>17 / 17</b> Phase 4 full-panel invariants &amp; <b>93 / 93</b> pytest unit and integration tests passing.</li>
+            <li><b>0</b> duplicate primary keys and <b>0</b> NaN/Inf values across all 282,621 output rows.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact">
+  <div class="wrap">
+    <h2 class="section-title">Data, Code &amp; Attribution</h2>
+    <p><code>nport-panel</code> is open-source clean-room software released under the Apache License 2.0. Rebuild all five Parquet tables from public SEC inputs or load the checksummed <code>v0.1.0</code> release directly in Polars, DuckDB, Python, or R.</p>
+    <div class="footer-links">
+      <a href="https://goudarzi.me/">&larr; Back to goudarzi.me</a>
+      <a href="https://github.com/GoudarziMostafa/nport-panel">GitHub Repository</a>
+      <a href="https://github.com/GoudarziMostafa/nport-panel/releases/tag/v0.1.0">v0.1.0 Parquet Release</a>
+      <a href="https://github.com/GoudarziMostafa/nport-panel/blob/v0.1.0/docs/DATA_DICTIONARY.md">Data Dictionary</a>
+      <a href="https://github.com/GoudarziMostafa/nport-panel/blob/v0.1.0/reports/panel_validation.md">Validation Report</a>
+    </div>
+    <p class="footer-note">Dashboard slices are generated reproducibly by <code>scripts/build_dashboard_data.py</code> from the SHA-256-verified <code>v0.1.0</code> Parquet panel. Public SEC EDGAR and DERA Form N-PORT / Form N-CEN filings are free to reuse; the SEC does not endorse or certify this project. Pre-parsed N-PORT tables and retrospective security-master search aliases derive from pinned <code>ZipLime/fund-holdings-nport</code> (<code>6aa8d40e1b06</code>) and <code>ZipLime/security-master</code> (<code>020edda9cc5d</code>) datasets under Apache-2.0 (audited against raw SEC DERA archives across two control quarters).</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var DATA = "./data/";
+  var QS = [];
+  for (var y = 2020; y <= 2025; y++) for (var k = 1; k <= 4; k++) QS.push(y + "Q" + k);
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c];
+    });
+  }
+  function usd(v, forceSign) {
+    if (v == null || isNaN(v)) return "n/a";
+    var a = Math.abs(v), s = v < 0 ? "\u2212" : (forceSign && v > 0 ? "+" : ""), u;
+    if (a >= 1e12) u = (a / 1e12).toFixed(2) + "T";
+    else if (a >= 1e9) u = (a / 1e9).toFixed(2) + "B";
+    else if (a >= 1e6) u = (a / 1e6).toFixed(2) + "M";
+    else if (a >= 1e3) u = (a / 1e3).toFixed(1) + "K";
+    else u = a.toLocaleString("en-US", {maximumFractionDigits: 0});
+    return s + "$" + u;
+  }
+  function pct(v, d, forceSign) {
+    if (v == null || isNaN(v)) return "n/a";
+    var s = v < 0 ? "\u2212" : (forceSign && v > 0 ? "+" : "");
+    return s + Math.abs(v).toFixed(d == null ? 2 : d) + "%";
+  }
+  function edgarUrl(cikInt, acc) {
+    if (!cikInt || !acc) return null;
+    return "https://www.sec.gov/Archives/edgar/data/" + cikInt + "/" + acc.replace(/-/g, "") + "/" + acc + "-index.htm";
+  }
+  function edgarLink(cikInt, acc, label) {
+    var u = edgarUrl(cikInt, acc);
+    return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(label) + " &nearr;</a>" : "";
+  }
+  function getText(p) {
+    return fetch(p).then(function (r) {
+      if (!r.ok) throw new Error(p + " (" + r.status + ")");
+      return r.text();
+    });
+  }
+  function getJSON(p) { return getText(p).then(JSON.parse); }
+  function parseCSV(t) {
+    var o = [], r = [], f = "", q = false, i = 0, n = t.length, c;
+    for (; i < n; i++) {
+      c = t[i];
+      if (q) { if (c === '"') { if (t[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+      else if (c === '"') q = true;
+      else if (c === ",") { r.push(f); f = ""; }
+      else if (c === "\n") { r.push(f); o.push(r); r = []; f = ""; }
+      else if (c !== "\r") f += c;
+    }
+    if (f !== "" || r.length) { r.push(f); o.push(r); }
+    return o;
+  }
+  function failMsg(el, what, e) {
+    if (!el) return;
+    el.className = "err";
+    el.textContent = "Could not load " + what + " (" + e.message + "). Serve over HTTP with ./data/ present.";
+  }
+  function fillQ(sel, list) {
+    var arr = list || QS;
+    sel.innerHTML = arr.map(function (q) { return '<option value="' + q + '">' + q + "</option>"; }).join("");
+  }
+  function lastIdx(vals) {
+    for (var i = vals.length - 1; i >= 0; i--) if (vals[i] != null) return i;
+    return vals.length - 1;
+  }
+  function bindSeg(attr, fn) {
+    var b = document.querySelectorAll("button[data-" + attr + "]");
+    Array.prototype.forEach.call(b, function (x) {
+      x.addEventListener("click", function () {
+        Array.prototype.forEach.call(b, function (o) { o.setAttribute("aria-pressed", o === x ? "true" : "false"); });
+        fn(x.getAttribute("data-" + attr));
+      });
+    });
+  }
+
+  /* ---------- Interactive SVG Line Chart ---------- */
+  function ticks(lo, hi, n) {
+    var span = (hi - lo) || 1, step = Math.pow(10, Math.floor(Math.log10(span / n))), e = span / n / step, t = [], i;
+    step *= e >= 5 ? 5 : e >= 2 ? 2 : 1;
+    for (i = Math.ceil(lo / step - 1e-9); i * step <= hi + step * 1e-9; i++) t.push(+(i * step).toFixed(10));
+    return t;
+  }
+  function drawLineChart(el, c) {
+    el._c = c;
+    var W = 680, H = c.height || 248, L = 60, R = 14, T = 14, B = 28, vals = [], n = c.labels.length;
+    c.series.forEach(function (s) { s.vals.forEach(function (v) { if (v != null && !isNaN(v)) vals.push(v); }); });
+    if (!vals.length) { el.innerHTML = '<p class="note">No observations available for this selection.</p>'; return; }
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (c.zero) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+    var pad = (hi - lo || 1) * 0.08;
+    if (!(c.zero && lo === 0)) lo -= pad;
+    hi += pad;
+    if (hi === lo) { hi += 1; lo -= 1; }
+    var tk = ticks(lo, hi, 4);
+    function X(j) { return L + j * (W - L - R) / Math.max(1, n - 1); }
+    function Y(v) { return T + (hi - v) / (hi - lo) * (H - T - B); }
+    var g = "";
+    tk.forEach(function (v) {
+      g += '<line class="' + (v === 0 ? "zl" : "gl") + '" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/>';
+      g += '<text class="tx" x="' + (L - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">' + esc(c.fmt(v)) + "</text>";
+    });
+    c.labels.forEach(function (q, j) {
+      if (q.slice(-2) === "Q1") g += '<text class="tx" x="' + X(j).toFixed(1) + '" y="' + (H - 7) + '" text-anchor="middle">' + q.slice(0, 4) + "</text>";
+    });
+    if (c.sel != null) {
+      g += '<line class="sl" x1="' + X(c.sel).toFixed(1) + '" x2="' + X(c.sel).toFixed(1) + '" y1="' + T + '" y2="' + (H - B) + '"/>';
+    }
+    c.series.forEach(function (s, k) {
+      var d = "", pen = false, cls = s.cls || ("s" + k);
+      s.vals.forEach(function (v, j) {
+        if (v == null || isNaN(v)) { pen = false; return; }
+        d += (pen ? "L" : "M") + X(j).toFixed(1) + " " + Y(v).toFixed(1);
+        pen = true;
+      });
+      if (d) g += '<path class="ln ' + cls + '" d="' + d + '"/>';
+      s.vals.forEach(function (v, j) {
+        if (v != null && !isNaN(v)) {
+          g += '<circle class="pt ' + cls + (s.hollow && s.hollow[j] ? " hol" : "") + '" cx="' + X(j).toFixed(1) + '" cy="' + Y(v).toFixed(1) + '" r="' + (j === c.sel ? 5 : 3.1) + '"/>';
+        }
+      });
+    });
+    el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(c.label) + '">' + g + "</svg>";
+    el._g = {L: L, R: R, W: W, n: n};
+    if (!el._wired) {
+      el._wired = true;
+      var h = function (ev) {
+        var s = el.querySelector("svg"), a = el._g, c2 = el._c;
+        if (!s || !c2 || !c2.onsel) return;
+        var rc = s.getBoundingClientRect(), px = (ev.clientX - rc.left) / rc.width * a.W;
+        var j = Math.round((px - a.L) / (a.W - a.L - a.R) * (a.n - 1));
+        j = Math.max(0, Math.min(a.n - 1, j));
+        if (j !== c2.sel) c2.onsel(j);
+      };
+      el.addEventListener("pointermove", h);
+      el.addEventListener("click", h);
+    }
+  }
+
+  /* ---------- Accessible Custom Combobox (desktop scrollbar + mobile safe) ---------- */
+  function attachCombobox(cfg) {
+    var inp = cfg.input, ul = cfg.list, act = 0, items = [];
+    // Prevent scrollbar drag or button press inside listbox from blurring input prematurely
+    ul.addEventListener("pointerdown", function (e) { e.preventDefault(); });
+    function close(restore) {
+      ul.hidden = true;
+      inp.setAttribute("aria-expanded", "false");
+      if (restore && cfg.getLabel) inp.value = cfg.getLabel();
+    }
+    function pick(it) {
+      cfg.onPick(it);
+      close(true);
+    }
+    function hl() {
+      var btns = ul.querySelectorAll("button");
+      Array.prototype.forEach.call(btns, function (b, i) {
+        b.className = i === act ? "on" : "";
+        if (i === act) b.scrollIntoView({block: "nearest"});
+      });
+    }
+    function render(q) {
+      items = cfg.search(q);
+      act = 0;
+      ul.innerHTML = "";
+      if (!items.length) {
+        ul.innerHTML = '<li><button type="button" disabled><span class="lb-sub">No matching result</span></button></li>';
+      } else {
+        items.forEach(function (it, idx) {
+          var li = document.createElement("li"), b = document.createElement("button");
+          b.type = "button";
+          b.tabIndex = -1;
+          b.innerHTML = cfg.renderItem(it);
+          b.addEventListener("click", function () { pick(it); });
+          b.addEventListener("pointerenter", function () { act = idx; hl(); });
+          li.appendChild(b);
+          ul.appendChild(li);
+        });
+      }
+      ul.hidden = false;
+      inp.setAttribute("aria-expanded", "true");
+      hl();
+    }
+    inp.addEventListener("focus", function () { inp.select(); render(""); });
+    inp.addEventListener("click", function () { if (ul.hidden) render(""); });
+    inp.addEventListener("input", function () { render(inp.value); });
+    inp.addEventListener("blur", function () { close(true); });
+    inp.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (ul.hidden) render(inp.value);
+        else if (items.length) {
+          act = Math.max(0, Math.min(items.length - 1, act + (e.key === "ArrowDown" ? 1 : -1)));
+          hl();
+        }
+      } else if (e.key === "Enter") {
+        e.preventDefault();
+        if (!ul.hidden && items[act]) { pick(items[act]); inp.blur(); }
+      } else if (e.key === "Escape") {
+        close(true);
+        inp.blur();
+      }
+    });
+  }
+
+  /* ---------- Shared State & Cross-Section Navigation ---------- */
+  var STRUCT = {N1A_ETF: "N-1A ETF", N1A_MUTUAL_FUND: "Mutual fund", UIT_ETF: "UIT ETF"};
+  var fundMetaReady = null, fundMetaList = [], fundByUid = {};
+  function ensureFundMeta() {
+    if (!fundMetaReady) {
+      fundMetaReady = getJSON(DATA + "fund-meta.json").then(function (d) {
+        fundMetaList = d.funds.map(function (r, idx) {
+          var o = {
+            idx: idx, uid: r[0], tk: r[1], all: r[2], name: r[3],
+            stRaw: r[4], st: r[5] ? "Hybrid ETF+MF" : (STRUCT[r[4]] || r[4]),
+            hybrid: !!r[5], cik: r[6], aum: r[7], lq: r[8], in90: !!r[9]
+          };
+          o.short = (o.tk && o.tk !== o.uid ? o.tk + " \u00b7 " : "") + o.name;
+          o.al = o.all ? o.all.toUpperCase().split(",").filter(Boolean) : [];
+          if (o.tk && o.al.indexOf(o.tk.toUpperCase()) === -1) o.al.unshift(o.tk.toUpperCase());
+          fundByUid[o.uid] = o;
+          return o;
+        });
+        return fundMetaList;
+      });
+    }
+    return fundMetaReady;
+  }
+
+  /* ---------- Section 1: Multi-Fund Sign-Bug Explorer ---------- */
+  var sg = {data: null, fIdx: 0, mode: "raw", q: "2020Q1"};
+  function renderSignSection() {
+    if (!sg.data) return;
+    var f = sg.data.funds[sg.fIdx];
+    var qObj = f.quarters[sg.q];
+    $("sign-fund-title").textContent = f.ticker + " \u00b7 " + f.fund_name + " (" + f.fund_uid + ")";
+    $("sign-q").value = sg.q;
+
+    if (!qObj || qObj.sales == null) {
+      $("sign-net").textContent = "n/a";
+      $("sign-verdict").textContent = "No flow observations in this quarter.";
+      $("sign-bars").innerHTML = "";
+      return;
+    }
+
+    var isRaw = sg.mode === "raw";
+    var netVal = isRaw ? qObj.raw_net : qObj.norm_net;
+    var redVal = isRaw ? qObj.raw_red : qObj.norm_red;
+    var sales = qObj.sales || 0, reinv = qObj.reinv || 0;
+    var maxAbs = Math.max(Math.abs(sales), Math.abs(qObj.raw_red || 0), Math.abs(qObj.raw_net || 0), Math.abs(qObj.norm_net || 0), 1);
+
+    $("sign-net").textContent = usd(netVal, true);
+    var signFlipped = qObj.had_neg && (qObj.raw_net * qObj.norm_net < 0);
+    $("sign-net").className = "big-stat " + (isRaw && qObj.had_neg ? "bad" : "good");
+
+    if (qObj.had_neg) {
+      $("sign-verdict").textContent = isRaw
+        ? (signFlipped
+            ? "Phantom inflow: subtracting a negative redemption flips selling pressure into a massive false inflow."
+            : "Overstated flow: negative redemption (" + qObj.n_neg_months + " of 3 months) adds redemptions instead of subtracting them.")
+        : "Sign-normalized: redemption magnitude is subtracted properly, matching actual change in fund net assets.";
+    } else {
+      $("sign-verdict").textContent = "In " + sg.q + ", this fund reported positive redemption magnitudes (0 negative months); raw and normalized match.";
+    }
+
+    // Show signed contribution to net_flow = sales + reinv - redemption so bars visually sum to net flow
+    var redContrib = -redVal;
+    var rows = [
+      ["+ Sales", sales, sales, "neu"],
+      reinv ? ["+ Reinvestments", reinv, reinv, "neu"] : null,
+      [isRaw ? "\u2212 Redemptions (raw " + usd(redVal, true) + ")" : "\u2212 Redemptions", redContrib, redContrib, isRaw && qObj.had_neg ? "bad" : "neu"],
+      ["= Quarterly net flow", netVal, netVal, isRaw && qObj.had_neg ? "bad" : "good"]
+    ].filter(Boolean);
+
+    $("sign-bars").innerHTML = rows.map(function (r) {
+      var disp = r[1], barV = r[2], pos = barV >= 0, w = Math.min(50, Math.abs(barV) / maxAbs * 49);
+      return '<div class="bar-row"><div class="bar-lab">' + esc(r[0]) + '</div><div class="bar-num">' + usd(disp, true) + '</div><div class="track">' +
+        '<span class="fill ' + (pos ? "pos " : "neg ") + r[3] + '" style="width:' + w.toFixed(2) + '%"></span></div></div>';
+    }).join("");
+
+    var errVal = isRaw ? qObj.raw_err_pct : qObj.norm_err_pct;
+    $("sign-err").textContent = errVal != null ? pct(errVal, 2) : "n/a (non-cal FYE)";
+    $("sign-err").style.color = (isRaw && qObj.had_neg && errVal > 5) ? "var(--crimson)" : "var(--ink)";
+
+    var ts = qObj.top_stock;
+    if (ts) {
+      var expV = isRaw ? ts.raw_exposure_usd : ts.norm_exposure_usd;
+      $("sign-stock-val").textContent = usd(expV, true);
+      $("sign-stock-val").style.color = (isRaw && qObj.had_neg) ? "var(--crimson)" : "var(--ink)";
+      $("sign-stock-desc").innerHTML = 'Implied flow from ' + esc(f.ticker) + ' into #1 holding <button type="button" class="link-btn" data-jump-cik="' + esc(ts.cik) + '" data-jump-q="' + esc(sg.q) + '">' + esc(ts.ticker || ts.name) + "</button> (" + ts.weight_pct.toFixed(2) + "% weight)";
+      var jb = $("sign-stock-desc").querySelector("button[data-jump-cik]");
+      if (jb) jb.addEventListener("click", function () { jumpToStock(ts.cik, sg.q); });
+    } else {
+      $("sign-stock-val").textContent = "n/a";
+      $("sign-stock-desc").textContent = "Implied flow exposure in #1 equity holding";
+    }
+
+    var fLinks = (qObj.flow_accs || []).map(function (pair, idx, arr) {
+      return edgarLink(pair[1], pair[0], arr.length > 1 ? "N-PORT " + (idx + 1) + "/" + arr.length + " (" + pair[0] + ")" : "N-PORT filing " + pair[0]);
+    }).filter(Boolean).join(" &middot; ");
+    $("sign-filing-note").innerHTML = "Lagged NAV: <strong>" + usd(qObj.lagged_na) + "</strong>" +
+      (qObj.ending_na != null ? " &middot; Ending NAV: <strong>" + usd(qObj.ending_na) + "</strong>" : "") +
+      (qObj.return_pct != null ? " &middot; Return: <strong>" + pct(qObj.return_pct, 2, true) + "</strong>" : "") +
+      (fLinks ? " &middot; Source: " + fLinks : "");
+
+    // Right-hand 24Q chart
+    var rawSeries = QS.map(function (q) {
+      var x = f.quarters[q];
+      return x && x.raw_net != null && x.lagged_na > 0 ? 100 * x.raw_net / x.lagged_na : null;
+    });
+    var normSeries = QS.map(function (q) {
+      var x = f.quarters[q];
+      return x && x.norm_net != null && x.lagged_na > 0 ? 100 * x.norm_net / x.lagged_na : null;
+    });
+    var qIdx = Math.max(0, QS.indexOf(sg.q));
+    drawLineChart($("sign-chart"), {
+      labels: QS,
+      series: [
+        {vals: normSeries, cls: "s0"},
+        {vals: rawSeries, cls: "s1"}
+      ],
+      zero: true,
+      sel: qIdx,
+      fmt: function (v) { return v.toFixed(0) + "%"; },
+      label: "Raw vs sign-normalized quarterly net flow % for " + f.ticker,
+      onsel: function (j) {
+        if (f.quarters[QS[j]]) { sg.q = QS[j]; renderSignSection(); }
+      }
+    });
+    $("sign-chart-read").textContent = sg.q + ": As reported " + pct(rawSeries[qIdx], 2, true) + " vs. Sign-normalized " + pct(normSeries[qIdx], 2, true) + " of lagged NAV";
+  }
+
+  function pickSignFund(idx) {
+    sg.fIdx = idx;
+    var f = sg.data.funds[idx];
+    sg.q = f.default_quarter;
+    var availQs = QS.filter(function (q) { return !!f.quarters[q]; });
+    $("sign-q").innerHTML = availQs.map(function (q) {
+      var neg = f.quarters[q].had_neg;
+      return '<option value="' + q + '">' + q + (neg ? " (neg. redemption)" : "") + "</option>";
+    }).join("");
+    Array.prototype.forEach.call($("sign-pills").querySelectorAll("button"), function (b, i) {
+      b.classList.toggle("active", i === idx);
+      b.setAttribute("aria-pressed", i === idx ? "true" : "false");
+    });
+    renderSignSection();
+  }
+
+  bindSeg("sm", function (m) { sg.mode = m; renderSignSection(); });
+  $("sign-q").addEventListener("change", function () { sg.q = this.value; renderSignSection(); });
+
+  getJSON(DATA + "sign-trap.json").then(function (d) {
+    sg.data = d;
+    var box = $("sign-pills");
+    box.innerHTML = d.funds.map(function (f, i) {
+      var negCnt = Object.keys(f.quarters).filter(function (q) { return f.quarters[q].had_neg; }).length;
+      return '<button type="button" class="pill' + (i === 0 ? " active" : "") + '" aria-pressed="' + (i === 0 ? "true" : "false") + '" data-sfi="' + i + '">' +
+        esc(f.ticker) + " <small>" + negCnt + "Q affected</small></button>";
+    }).join("");
+    Array.prototype.forEach.call(box.querySelectorAll("button"), function (b) {
+      b.addEventListener("click", function () { pickSignFund(+b.getAttribute("data-sfi")); });
+    });
+    pickSignFund(0);
+  }).catch(function (e) { failMsg($("sign-verdict"), "sign-trap data", e); });
+
+  /* ---------- Section 2: Stock Lookup + Leaderboard + Attribution ---------- */
+  var st = {
+    ix: null, byCik: {}, fields: [],
+    shards: {}, attribShards: {},
+    lb: null, lbQ: "2020Q1", lbMetric: "pct_out",
+    vint: "first_published", cik: "0001094285", rec: null, sel: 0
+  };
+
+  fillQ($("lb-q"));
+  fillQ($("s-q"));
+  $("lb-q").value = st.lbQ;
+
+  function renderLeaderboard() {
+    if (!st.lb || !st.ix) return;
+    $("lb-q").value = st.lbQ;
+    Array.prototype.forEach.call($("lb-presets").querySelectorAll("button"), function (b) {
+      b.classList.toggle("active", b.getAttribute("data-q") === st.lbQ);
+    });
+    var qData = st.lb.vintages[st.vint] && st.lb.vintages[st.vint][st.lbQ];
+    var rows = (qData && qData[st.lbMetric]) || [];
+    var isPct = st.lbMetric.indexOf("pct_") === 0;
+    $("lb-filter-note").textContent = isPct
+      ? "Filtered to liquid institutional sample (\u226585% flow coverage, \u2265$100M passive holdings, \u22655 funds). Click any stock to inspect."
+      : "Ranked by total estimated passive dollar flow in " + st.lbQ + ". Click any stock to inspect.";
+
+    if (!rows.length) {
+      $("lb-tab").innerHTML = '<tbody><tr><td class="note">No stocks meet filter criteria in this quarter.</td></tr></tbody>';
+      return;
+    }
+    $("lb-tab").innerHTML =
+      "<thead><tr><th>Issuer</th><th class='num'>Flow / Hold</th><th class='num'>Est. Flow</th><th class='num'>Holdings</th></tr></thead><tbody>" +
+      rows.map(function (r) {
+        var cik = r[0], info = st.byCik[cik] || {name: "CIK " + cik, tk: ""};
+        var active = cik === st.cik ? ' class="active"' : "";
+        var cls = r[1] < 0 ? "neg-tx" : "pos-tx";
+        return '<tr data-cik="' + esc(cik) + '"' + active + ">" +
+          "<td><strong>" + esc(info.tk || cik) + '</strong> <span style="color:var(--secondary);font-size:.82rem">' + esc(info.name.slice(0, 26)) + "</span></td>" +
+          '<td class="num ' + cls + '">' + pct(r[1], 2, true) + "</td>" +
+          '<td class="num ' + cls + '">' + usd(r[2], true) + "</td>" +
+          '<td class="num">' + usd(r[3]) + "</td></tr>";
+      }).join("") + "</tbody>";
+
+    Array.prototype.forEach.call($("lb-tab").querySelectorAll("tbody tr"), function (tr) {
+      tr.addEventListener("click", function () {
+        var cik = tr.getAttribute("data-cik");
+        st.sel = QS.indexOf(st.lbQ);
+        pickStock(cik, st.lbQ);
+      });
+    });
+  }
+
+  function renderAttribution(cik, q) {
+    var key = cik.slice(-2);
+    var tab = $("s-attrib-tab");
+    $("s-attrib-title").textContent = "Top contributing passive funds in " + q + " (" + (st.vint === "first_published" ? "90-day vintage" : "quarter-start vintage") + ")";
+    tab.innerHTML = '<tbody><tr><td class="note">Loading fund attribution&hellip;</td></tr></tbody>';
+
+    var pShard = st.attribShards[key]
+      ? Promise.resolve(st.attribShards[key])
+      : getJSON(DATA + "attrib/" + key + ".json").then(function (s) { st.attribShards[key] = s; return s; });
+
+    Promise.all([ensureFundMeta(), pShard]).then(function (res) {
+      if (st.cik !== cik || QS[st.sel] !== q) return;
+      var shard = res[1];
+      var entry = shard.issuers[cik] && shard.issuers[cik][st.vint] && shard.issuers[cik][st.vint][q];
+      if (!entry || !entry[0] || !entry[0].length) {
+        tab.innerHTML = '<tbody><tr><td class="note">No resolved passive fund holdings in this quarter/vintage.</td></tr></tbody>';
+        return;
+      }
+      var topRows = entry[0], rest = entry[1], accs = shard.accs, tiers = shard.tiers;
+      function resolveAcc(aid, defaultCik) {
+        if (aid == null || !accs[aid]) return [null, 0];
+        var a = accs[aid];
+        return [a[0], a[1] || defaultCik];
+      }
+      var html = "<thead><tr><th>Passive Fund</th><th class='num'>Weight</th><th class='num'>Fund Flow</th><th class='num'>Stock Contrib.</th><th>Link &amp; SEC EDGAR</th></tr></thead><tbody>";
+      topRows.forEach(function (r) {
+        var fm = fundMetaList[r[0]] || {tk: "", name: "Fund", cik: 0, uid: "", in90: false};
+        var holdUsd = r[1], wPct = r[2], fFlow = r[3], contrib = r[4], tier = tiers[r[5]] || "Tier 1";
+        var lagA = resolveAcc(r[6], fm.cik), ncA = resolveAcc(r[8], fm.cik);
+        var fIds = r[7] == null ? [] : (Array.isArray(r[7]) ? r[7] : [r[7]]);
+        var flowLinks = fIds.map(function (fid, idx, arr) {
+          var fa = resolveAcc(fid, fm.cik);
+          return edgarLink(fa[1], fa[0], arr.length > 1 ? "Flows " + (idx + 1) + "/" + arr.length : "Flows");
+        });
+        var links = [edgarLink(lagA[1], lagA[0], "Holdings")]
+          .concat(flowLinks)
+          .concat([edgarLink(ncA[1], ncA[0], "N-CEN")])
+          .filter(Boolean).join(" &middot; ");
+        var cCls = contrib == null ? "" : (contrib < 0 ? "neg-tx" : "pos-tx");
+        var fundLabel = fm.in90
+          ? '<button type="button" class="link-btn" data-jump-fund="' + esc(fm.uid) + '" data-jump-fq="' + esc(q) + '">' + esc(fm.tk) + "</button>"
+          : "<strong>" + esc(fm.tk) + "</strong>";
+        html += "<tr>" +
+          "<td>" + fundLabel + ' <div style="font-size:.79rem;color:var(--secondary)">' + esc(fm.name) + " (" + usd(holdUsd) + " held)</div></td>" +
+          '<td class="num">' + (wPct != null ? wPct.toFixed(3) + "%" : "n/a") + "</td>" +
+          '<td class="num">' + (fFlow != null ? usd(fFlow, true) : '<span style="color:var(--secondary)">pending</span>') + "</td>" +
+          '<td class="num ' + cCls + '">' + (contrib != null ? usd(contrib, true) : "n/a") + "</td>" +
+          '<td><span class="badge">' + esc(tier) + '</span><div class="edgar-links" style="margin-top:.2rem">' + links + "</div></td>" +
+          "</tr>";
+      });
+      if (rest && rest[0] > 0) {
+        var rCls = rest[3] == null ? "" : (rest[3] < 0 ? "neg-tx" : "pos-tx");
+        html += '<tr style="background:var(--pale-blue)">' +
+          "<td><strong>All other " + rest[0].toLocaleString("en-US") + " passive funds</strong> <span style='font-size:.79rem;color:var(--secondary)'>(" + rest[1].toLocaleString("en-US") + " with 3m flows, " + usd(rest[2]) + " held)</span></td>" +
+          '<td class="num">&mdash;</td><td class="num">&mdash;</td>' +
+          '<td class="num ' + rCls + '">' + (rest[3] != null ? usd(rest[3], true) : "n/a") + "</td>" +
+          "<td><span style='font-size:.78rem;color:var(--secondary)'>Sums to total exposure (within rounding)</span></td></tr>";
+      }
+      html += "</tbody>";
+      tab.innerHTML = html;
+      Array.prototype.forEach.call(tab.querySelectorAll("button[data-jump-fund]"), function (b) {
+        b.addEventListener("click", function () {
+          jumpToFund(b.getAttribute("data-jump-fund"), b.getAttribute("data-jump-fq"));
+        });
+      });
+    }).catch(function (e) { failMsg(tab, "attribution shard", e); });
+  }
+
+  function renderStock() {
+    var info = st.byCik[st.cik] || {name: "CIK " + st.cik, tk: "", tickers: []};
+    $("s-title").textContent = (info.tk ? info.tk + " \u00b7 " : "") + info.name + " (CIK " + st.cik + ")";
+    if (info.tickers && info.tickers.length) {
+      $("s-aliases").textContent = "Observed SEC/FTD ticker spans: " + info.tickers.slice(0, 4).map(function (t) {
+        return t[0] + " (" + t[1].slice(0, 4) + "\u2013" + t[2].slice(0, 4) + ")";
+      }).join(", ");
+    } else {
+      $("s-aliases").textContent = "No exchange ticker span in security-master; matched strictly by CIK/CUSIP/LEI.";
+    }
+
+    Array.prototype.forEach.call($("stock-spotlights").querySelectorAll("button"), function (b) {
+      b.classList.toggle("active", b.getAttribute("data-cik") === st.cik);
+    });
+
+    var rows = st.rec && st.rec[st.vint];
+    if (!rows || !rows.length) {
+      $("s-chart").innerHTML = '<p class="note">No observations for this issuer in the selected vintage.</p>';
+      $("s-tab").innerHTML = "";
+      $("s-read").textContent = "";
+      $("s-attrib-tab").innerHTML = "";
+      return;
+    }
+    var m = {};
+    rows.forEach(function (v) {
+      var o = {};
+      st.fields.forEach(function (k, i) { o[k] = v[i]; });
+      m[o.quarter] = o;
+    });
+    var vals = QS.map(function (q) {
+      var o = m[q];
+      return o && o.n_passive_funds_with_flows > 0 && o.passive_flow_to_matched_holdings_ratio != null
+        ? 100 * o.passive_flow_to_matched_holdings_ratio : null;
+    });
+    if (st.sel == null || st.sel < 0) st.sel = lastIdx(vals);
+
+    function showQuarter() {
+      var q = QS[st.sel], o = m[q], v = vals[st.sel];
+      $("s-q").value = q;
+      $("s-read").textContent = q + ": " + (v == null ? "Unavailable (no matched 3-month flows)" : pct(v, 2, true) + " of matched passive holdings (" + usd(o.passive_flow_usd, true) + ")");
+      if (!o) {
+        $("s-tab").innerHTML = '<tbody><tr><td>Status</td><td class="num">No holding row in ' + esc(q) + "</td></tr></tbody>";
+        $("s-attrib-tab").innerHTML = '<tbody><tr><td class="note">No passive fund holdings recorded for ' + esc(q) + ".</td></tr></tbody>";
+        return;
+      }
+      var none = !(o.n_passive_funds_with_flows > 0), un = "Unavailable (0 funds with 3m flows)";
+      var kvRows = [
+        ["Estimated passive flow exposure", none ? un : usd(o.passive_flow_usd, true)],
+        ["Flow / matched passive holdings", none ? un : pct(100 * o.passive_flow_to_matched_holdings_ratio, 2, true)],
+        ["Day-90 flow coverage of holdings", pct(100 * o.flow_coverage_value_share, 1)],
+        ["Funds with 3m flows / total holders", o.n_passive_funds_with_flows + " of " + o.n_passive_funds + " passive funds"],
+        ["Lagged passive holdings (all eligible)", usd(o.passive_holdings_lag_usd)],
+        ["Lagged passive holdings (matched w/ flows)", usd(o.passive_holdings_with_flows_lag_usd)],
+        ["Latest included flow filing date", o.max_flow_filed_date || "n/a"]
+      ];
+      $("s-tab").innerHTML = "<tbody>" + kvRows.map(function (r) {
+        return "<tr><td>" + esc(r[0]) + '</td><td class="num"><strong>' + esc(r[1]) + "</strong></td></tr>";
+      }).join("") + "</tbody>";
+      renderAttribution(st.cik, q);
+    }
+
+    var cfg = {
+      labels: QS,
+      series: [{vals: vals, cls: "s0"}],
+      zero: true,
+      sel: st.sel,
+      fmt: function (v) { return v.toFixed(1) + "%"; },
+      label: "Quarterly passive flow exposure (% of matched holdings) for " + info.name,
+      onsel: function (j) { st.sel = j; cfg.sel = j; drawLineChart($("s-chart"), cfg); showQuarter(); }
+    };
+    drawLineChart($("s-chart"), cfg);
+    showQuarter();
+    renderLeaderboard();
+  }
+
+  function pickStock(cik, preferQuarter) {
+    st.cik = cik;
+    st.sel = preferQuarter ? QS.indexOf(preferQuarter) : null;
+    if ($("sq")) $("sq").value = "";
+    var key = cik.slice(-2);
+    var p = st.shards[key]
+      ? Promise.resolve(st.shards[key])
+      : getJSON(DATA + "stocks/" + key + ".json").then(function (s) { st.shards[key] = s; return s; });
+    p.then(function (s) {
+      if (st.cik !== cik) return;
+      st.rec = s.issuers[cik] || null;
+      if (st.sel == null || st.sel < 0) {
+        var rows = st.rec && st.rec[st.vint];
+        st.sel = (cik === "0001094285" && !preferQuarter) ? 0 : (rows && rows.length ? QS.indexOf(rows[rows.length - 1][0]) : 23);
+      }
+      renderStock();
+    }).catch(function (e) { failMsg($("s-read"), "stock shard", e); });
+  }
+
+  function jumpToStock(cik, q) {
+    st.lbQ = q || st.lbQ;
+    pickStock(cik, q);
+    $("stock-exposure").scrollIntoView({behavior: "smooth", block: "start"});
+  }
+
+  bindSeg("sv", function (v) { st.vint = v; renderStock(); });
+  bindSeg("lbm", function (m) { st.lbMetric = m; renderLeaderboard(); });
+  $("lb-q").addEventListener("change", function () { st.lbQ = this.value; renderLeaderboard(); });
+  $("s-q").addEventListener("change", function () { st.sel = QS.indexOf(this.value); renderStock(); });
+
+  Array.prototype.forEach.call($("lb-presets").querySelectorAll("button"), function (b) {
+    b.addEventListener("click", function () { st.lbQ = b.getAttribute("data-q"); renderLeaderboard(); });
+  });
+  Array.prototype.forEach.call($("stock-spotlights").querySelectorAll("button"), function (b) {
+    b.addEventListener("click", function () {
+      var c = b.getAttribute("data-cik");
+      pickStock(c, c === "0001094285" ? "2020Q1" : null);
+    });
+  });
+
+  Promise.all([getJSON(DATA + "stock-index.json"), getJSON(DATA + "leaderboards.json")]).then(function (res) {
+    var ix = res[0];
+    st.lb = res[1];
+    st.fields = ix.stock_row_fields;
+    st.ix = ix.issuers.map(function (i) {
+      var syms = i.tickers.map(function (t) { return t[0].toUpperCase(); });
+      var o = {
+        cik: i.cik, name: i.name, nUp: i.name.toUpperCase(),
+        tickers: i.tickers, syms: syms, tk: syms[0] || "", hold: i.hold_usd || 0
+      };
+      st.byCik[i.cik] = o;
+      return o;
+    });
+    var topByHold = st.ix.slice().sort(function (a, b) { return b.hold - a.hold; }).slice(0, 12);
+
+    attachCombobox({
+      input: $("sq"),
+      list: $("sres"),
+      getLabel: function () { return ""; },
+      onPick: function (it) { pickStock(it.cik, null); },
+      search: function (raw) {
+        var q = raw.trim().toUpperCase(), d = q.replace(/^0+/, "");
+        if (!q) return topByHold;
+        var out = [];
+        st.ix.forEach(function (it) {
+          var sc = 0;
+          if (it.syms.indexOf(q) > -1) sc = 100;
+          else if (it.syms.some(function (s) { return s.indexOf(q) === 0; })) sc = 80;
+          else if (it.nUp.indexOf(q) === 0) sc = 60;
+          else if (it.nUp.indexOf(q) > -1) sc = 40;
+          else if (/^\d+$/.test(q) && d && it.cik.replace(/^0+/, "").indexOf(d) === 0) sc = 30;
+          if (sc) out.push([sc, it]);
+        });
+        out.sort(function (a, b) { return b[0] - a[0] || b[1].hold - a[1].hold; });
+        return out.slice(0, 12).map(function (x) { return x[1]; });
+      },
+      renderItem: function (it) {
+        var tkStr = it.syms.slice(0, 3).join("/") || "No ticker";
+        return '<span><span class="lb-main">' + esc(tkStr) + '</span> &middot; <span class="lb-sub">' + esc(it.name) + '</span></span>' +
+          '<span class="lb-meta">' + (it.hold > 0 ? usd(it.hold) + " &middot; " : "") + "CIK " + esc(it.cik) + "</span>";
+      }
+    });
+
+    pickStock("0001094285", "2020Q1");
+  }).catch(function (e) { failMsg($("s-read"), "stock index / leaderboards", e); });
+
+  /* ---------- Section 3: Fund Flow Comparison ---------- */
+  var fd = {ready: false, loading: false, series: null, a: "CIK:0000884394", b: "S000004310", unit: "pct", sel: null};
+  fillQ($("f-q"));
+
+  function unpackFundSeries(uid) {
+    var raw = fd.series && fd.series[uid], map = {};
+    if (!raw) return map;
+    var meta = fundByUid[uid] || {cik: 0};
+    raw.forEach(function (r) {
+      map[QS[r[0]]] = {
+        na: r[1], endNa: r[2], sales: r[3], reinv: r[4], red: r[5], net: r[6],
+        nm: r[7], full: !!r[8], ret: r[9], err: r[10], filed: r[11],
+        flowAccs: (r[12] || []).map(function (p) { return [p[0], p[1] || meta.cik]; }),
+        lagAcc: r[13], lagCik: r[14] || meta.cik
+      };
+    });
+    return map;
+  }
+
+  function renderFundSection() {
+    if (!fd.ready) return;
+    var A = fundByUid[fd.a], B = fundByUid[fd.b];
+    if (!A || !B) return;
+    $("fa").value = A.short;
+    $("fb").value = B.short;
+    $("la").textContent = A.tk + " (" + A.st + ")";
+    $("lb").textContent = B.tk + " (" + B.st + ")";
+
+    Array.prototype.forEach.call($("fund-presets").querySelectorAll("button"), function (btn) {
+      var match = btn.getAttribute("data-fa") === fd.a && btn.getAttribute("data-fb") === fd.b;
+      btn.classList.toggle("active", match);
+    });
+
+    // Contextual callout for Vanguard-style multi-class hybrid series
+    var hybNote = $("f-hybrid-note");
+    if (A.hybrid || B.hybrid) {
+      var hNames = [A.hybrid ? A : null, B.hybrid ? B : null].filter(Boolean).map(function (x) {
+        return "<strong>" + esc(x.tk) + "</strong> (" + esc(x.name) + ")";
+      }).join(" and ");
+      var v500Extra = (fd.a === "S000002839" || fd.b === "S000002839")
+        ? " For example, in <strong>2025Q3</strong> Vanguard 500 reports <strong>&minus;$182.4B (&minus;12.26%)</strong> net flow (reconciling to ending NAV within 0.44%): while the <code>VOO</code> ETF share class saw inflows, institutional retirement allocators redeemed $218.5B in-kind from the <code>VFFSX</code> Institutional Select mutual fund class in July 2025."
+        : "";
+      hybNote.innerHTML = "<strong>Multi-class hybrid series note:</strong> " + hNames + " combines ETF and mutual-fund share classes under a single SEC N-PORT series (<code>is_hybrid_etf_share_class = True</code>). Series-level flows therefore reflect institutional mutual-fund conversions as well as ETF creations." + v500Extra;
+      hybNote.hidden = false;
+    } else {
+      hybNote.hidden = true;
+    }
+
+    var qa = unpackFundSeries(fd.a), qb = unpackFundSeries(fd.b);
+    function valOf(r) {
+      if (!r || r.net == null) return null;
+      if (fd.unit === "usd") return r.net / 1e9;
+      return r.na > 0 ? 100 * r.net / r.na : null;
+    }
+    var va = QS.map(function (q) { return valOf(qa[q]); });
+    var vb = QS.map(function (q) { return valOf(qb[q]); });
+    var ha = QS.map(function (q) { var r = qa[q]; return !!r && r.nm != null && r.nm < 3; });
+    var hb = QS.map(function (q) { var r = qb[q]; return !!r && r.nm != null && r.nm < 3; });
+
+    if (fd.sel == null || fd.sel < 0) {
+      var both = QS.map(function (_, i) { return va[i] != null && vb[i] != null ? 1 : null; });
+      fd.sel = lastIdx(both.some(Boolean) ? both : va);
+    }
+
+    // Compute correlation on full 3m relative flows
+    var xs = [], ys = [], same = 0, gap = 0;
+    QS.forEach(function (q) {
+      var ra = qa[q], rb = qb[q];
+      if (ra && rb && ra.full && rb.full && ra.net != null && rb.net != null && ra.na > 0 && rb.na > 0) {
+        var pa = 100 * ra.net / ra.na, pb = 100 * rb.net / rb.na;
+        xs.push(pa); ys.push(pb); gap += Math.abs(pa - pb);
+        if (pa * pb > 0) same++;
+      }
+    });
+    if (fd.a === fd.b) $("f-sum").textContent = "Select two distinct funds above to compare.";
+    else if (xs.length >= 4) {
+      var N = xs.length, mx = xs.reduce(function (a, b) { return a + b; }, 0) / N, my = ys.reduce(function (a, b) { return a + b; }, 0) / N;
+      var sxy = 0, sxx = 0, syy = 0;
+      xs.forEach(function (v, i) { sxy += (v - mx) * (ys[i] - my); sxx += (v - mx) * (v - mx); syy += (ys[i] - my) * (ys[i] - my); });
+      var corr = sxx > 0 && syy > 0 ? (sxy / Math.sqrt(sxx * syy)).toFixed(2).replace("-", "\u2212") : "n/a";
+      $("f-sum").textContent = "Across " + N + " overlapping full 3-month quarters, their relative flows have correlation r = " + corr + ", differ by " + (gap / N).toFixed(2) + " percentage points on average, and share the same sign in " + same + " of " + N + " quarters.";
+    } else {
+      $("f-sum").textContent = "Fewer than 4 overlapping full 3-month flow quarters (" + xs.length + ") available between these two funds.";
+    }
+
+    function showQ() {
+      var q = QS[fd.sel], ra = qa[q], rb = qb[q];
+      $("f-q").value = q;
+      var fmtRead = fd.unit === "usd"
+        ? (ra && ra.net != null ? usd(ra.net, true) : "n/a") + " vs. " + (rb && rb.net != null ? usd(rb.net, true) : "n/a")
+        : pct(ra && ra.na > 0 && ra.net != null ? 100 * ra.net / ra.na : null, 2, true) + " vs. " + pct(rb && rb.na > 0 && rb.net != null ? 100 * rb.net / rb.na : null, 2, true);
+      $("f-read").textContent = q + ": " + A.tk + " vs. " + B.tk + " \u2014 " + fmtRead;
+
+      function cell(r, fn) { return r ? fn(r) : "n/a"; }
+      function fmtFundLinks(r) {
+        if (!r) return "n/a";
+        var fl = (r.flowAccs || []).map(function (p, idx, arr) {
+          var lbl = arr.length > 1
+            ? "Flows " + (idx + 1) + "/" + arr.length + (idx === arr.length - 1 && r.filed ? " (latest " + r.filed + ")" : "")
+            : "Flows" + (r.filed ? " (" + r.filed + ")" : "");
+          return edgarLink(p[1], p[0], lbl);
+        });
+        return [edgarLink(r.lagCik, r.lagAcc, "Lagged Holdings")].concat(fl).filter(Boolean).join(" &middot; ") || "n/a";
+      }
+      var rows = [
+        ["Quarterly net flow", cell(ra, function (r) { return usd(r.net, true); }), cell(rb, function (r) { return usd(r.net, true); })],
+        ["Flow / lagged net assets", cell(ra, function (r) { return r.na > 0 && r.net != null ? pct(100 * r.net / r.na, 2, true) : "n/a"; }), cell(rb, function (r) { return r.na > 0 && r.net != null ? pct(100 * r.net / r.na, 2, true) : "n/a"; })],
+        ["Quarterly return (median class)", cell(ra, function (r) { return pct(r.ret, 2, true); }), cell(rb, function (r) { return pct(r.ret, 2, true); })],
+        ["TNA law-of-motion error", cell(ra, function (r) { return r.err != null ? pct(r.err, 2) : "n/a (staggered FYE)"; }), cell(rb, function (r) { return r.err != null ? pct(r.err, 2) : "n/a (staggered FYE)"; })],
+        ["Flow reporting coverage", cell(ra, function (r) { return (r.nm == null ? 0 : r.nm) + " of 3 months"; }), cell(rb, function (r) { return (r.nm == null ? 0 : r.nm) + " of 3 months"; })],
+        ["Gross sales", cell(ra, function (r) { return usd(r.sales); }), cell(rb, function (r) { return usd(r.sales); })],
+        ["Reinvestments", cell(ra, function (r) { return usd(r.reinv); }), cell(rb, function (r) { return usd(r.reinv); })],
+        ["Gross redemptions (normalized)", cell(ra, function (r) { return usd(r.red); }), cell(rb, function (r) { return usd(r.red); })],
+        ["Lagged net assets", cell(ra, function (r) { return usd(r.na); }), cell(rb, function (r) { return usd(r.na); })],
+        ["Ending net assets", cell(ra, function (r) { return usd(r.endNa); }), cell(rb, function (r) { return usd(r.endNa); })],
+        ["Vehicle & SEC ID", esc(A.st + " \u00b7 " + A.uid), esc(B.st + " \u00b7 " + B.uid)],
+        ["SEC EDGAR filings (" + q + ")", fmtFundLinks(ra), fmtFundLinks(rb)]
+      ];
+      $("f-tab").innerHTML =
+        "<thead><tr><th>" + esc(q) + '</th><th class="num">' + esc(A.tk) + '</th><th class="num">' + esc(B.tk) + "</th></tr></thead><tbody>" +
+        rows.map(function (r, idx) {
+          return "<tr><td style='color:var(--secondary);font-weight:500'>" + r[0] + "</td>" +
+            '<td class="num">' + (idx >= 10 ? r[1] : esc(r[1])) + "</td>" +
+            '<td class="num">' + (idx >= 10 ? r[2] : esc(r[2])) + "</td></tr>";
+        }).join("") + "</tbody>";
+    }
+
+    var cfg = {
+      labels: QS,
+      series: [{vals: va, hollow: ha, cls: "s0"}, {vals: vb, hollow: hb, cls: "s1"}],
+      zero: true,
+      sel: fd.sel,
+      fmt: fd.unit === "usd" ? function (v) { return (v < 0 ? "\u2212$" : "$") + Math.abs(v).toFixed(0) + "B"; } : function (v) { return v.toFixed(0) + "%"; },
+      label: "Quarterly net flows for " + A.tk + " and " + B.tk,
+      onsel: function (j) { fd.sel = j; cfg.sel = j; drawLineChart($("f-chart"), cfg); showQ(); }
+    };
+    drawLineChart($("f-chart"), cfg);
+    showQ();
+  }
+
+  function initFunds() {
+    if (fd.loading || fd.ready) return Promise.resolve();
+    fd.loading = true;
+    return Promise.all([ensureFundMeta(), getJSON(DATA + "fund-series.json")]).then(function (res) {
+      fd.series = res[1].series;
+      var list90 = fundMetaList.filter(function (f) { return f.in90; });
+
+      ["a", "b"].forEach(function (which) {
+        attachCombobox({
+          input: $("f" + which),
+          list: $("f" + which + "-l"),
+          getLabel: function () { return (fundByUid[fd[which]] || {}).short || ""; },
+          onPick: function (it) { fd[which] = it.uid; fd.sel = null; renderFundSection(); },
+          search: function (raw) {
+            var q = raw.trim().toUpperCase();
+            if (!q) return list90.slice(0, 14);
+            var out = [];
+            list90.forEach(function (f) {
+              var sc = 0, n = f.name.toUpperCase(), u = f.uid.toUpperCase();
+              if (f.al.indexOf(q) > -1 || u === q) sc = 100;
+              else if (f.al.some(function (x) { return x.indexOf(q) === 0; })) sc = 80;
+              else if (n.indexOf(q) === 0) sc = 60;
+              else if (n.indexOf(q) > -1 || f.al.some(function (x) { return x.indexOf(q) > -1; })) sc = 40;
+              else if (u.indexOf(q) > -1) sc = 20;
+              if (sc) out.push([sc, f]);
+            });
+            out.sort(function (x, y) { return y[0] - x[0] || y[1].aum - x[1].aum; });
+            return out.slice(0, 14).map(function (x) { return x[1]; });
+          },
+          renderItem: function (f) {
+            var badge = f.hybrid ? '<span class="badge badge-hybrid">Hybrid ETF+MF</span> ' : "";
+            return '<span><span class="lb-main">' + esc(f.tk) + '</span> &middot; <span class="lb-sub">' + esc(f.name) + '</span></span>' +
+              '<span class="lb-meta">' + badge + esc(f.st) + " &middot; " + usd(f.aum) + "</span>";
+          }
+        });
+      });
+
+      fd.ready = true;
+      renderFundSection();
+    }).catch(function (e) { failMsg($("f-msg"), "fund series", e); });
+  }
+
+  function jumpToFund(uid, q) {
+    initFunds().then(function () {
+      if (!fundByUid[uid] || !fundByUid[uid].in90) return;
+      fd.a = uid;
+      if (fd.b === uid) fd.b = uid === "CIK:0000884394" ? "S000004310" : "CIK:0000884394";
+      fd.sel = q ? QS.indexOf(q) : null;
+      renderFundSection();
+      $("fund-flows").scrollIntoView({behavior: "smooth", block: "start"});
+    });
+  }
+
+  bindSeg("fm", function (u) { fd.unit = u; renderFundSection(); });
+  $("f-q").addEventListener("change", function () { fd.sel = QS.indexOf(this.value); renderFundSection(); });
+  Array.prototype.forEach.call($("fund-presets").querySelectorAll("button"), function (b) {
+    b.addEventListener("click", function () {
+      initFunds().then(function () {
+        fd.a = b.getAttribute("data-fa");
+        fd.b = b.getAttribute("data-fb");
+        fd.sel = null;
+        renderFundSection();
+      });
+    });
+  });
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); initFunds(); } }, {rootMargin: "700px"});
+    io.observe($("fund-flows"));
+  } else initFunds();
+
+  /* ---------- Section 4: Stacked Decomposed AUM Chart ---------- */
+  getText(DATA + "aum-by-quarter.csv").then(function (t) {
+    var rows = parseCSV(t), h = rows[0], ix = {}, m = {};
+    h.forEach(function (k, i) { ix[k] = i; });
+    rows.slice(1).filter(function (r) { return r.length > 1; }).forEach(function (r) { m[r[ix.quarter]] = r; });
+
+    var el = $("a-chart"), sel = QS.length - 1;
+    function drawAUM() {
+      var W = 760, H = 270, L = 56, R = 14, T = 14, B = 28, n = QS.length;
+      var maxT = 13.5;
+      function X(j) { return L + j * (W - L - R) / (n - 1); }
+      function Y(v) { return T + (maxT - v) / maxT * (H - T - B); }
+      var g = "";
+      [0, 3, 6, 9, 12].forEach(function (v) {
+        g += '<line class="' + (v === 0 ? "zl" : "gl") + '" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/>';
+        g += '<text class="tx" x="' + (L - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">$' + v + "T</text>";
+      });
+      QS.forEach(function (q, j) {
+        if (q.slice(-2) === "Q1") g += '<text class="tx" x="' + X(j).toFixed(1) + '" y="' + (H - 7) + '" text-anchor="middle">' + q.slice(0, 4) + "</text>";
+      });
+
+      // Stacked areas: Hybrid ETF+MF, Standalone ETF, Standalone MF, UIT ETF
+      var layers = [
+        {col: "hybrid_etf_aum_usd", fill: "rgba(36, 87, 114, 0.85)"},
+        {col: "standalone_etf_aum_usd", fill: "rgba(40, 57, 198, 0.82)"},
+        {col: "n1a_mutual_fund_aum_usd", fill: "rgba(125, 140, 168, 0.80)"},
+        {col: "uit_etf_aum_usd", fill: "rgba(50, 92, 76, 0.86)"}
+      ];
+      var base = QS.map(function () { return 0; });
+      layers.forEach(function (ly) {
+        var top = QS.map(function (q, j) { return base[j] + (+m[q][ix[ly.col]] / 1e12); });
+        var d = "M" + X(0).toFixed(1) + " " + Y(top[0]).toFixed(1);
+        for (var j = 1; j < n; j++) d += "L" + X(j).toFixed(1) + " " + Y(top[j]).toFixed(1);
+        for (var j2 = n - 1; j2 >= 0; j2--) d += "L" + X(j2).toFixed(1) + " " + Y(base[j2]).toFixed(1);
+        d += "Z";
+        g += '<path d="' + d + '" fill="' + ly.fill + '"/>';
+        base = top;
+      });
+
+      // Quarter-start causal vintage dashed line overlay
+      var rtPath = "";
+      QS.forEach(function (q, j) {
+        var v = +m[q][ix.quarter_start_aum_usd] / 1e12;
+        rtPath += (j ? "L" : "M") + X(j).toFixed(1) + " " + Y(v).toFixed(1);
+      });
+      g += '<path d="' + rtPath + '" fill="none" stroke="#131723" stroke-width="2.2" stroke-dasharray="6 4"/>';
+      g += '<line class="sl" x1="' + X(sel).toFixed(1) + '" x2="' + X(sel).toFixed(1) + '" y1="' + T + '" y2="' + (H - B) + '"/>';
+      g += '<circle cx="' + X(sel).toFixed(1) + '" cy="' + Y(base[sel]).toFixed(1) + '" r="4.5" fill="#131723"/>';
+
+      el.innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Decomposed passive U.S. equity AUM by quarter">' + g + "</svg>";
+      var r = m[QS[sel]];
+      $("a-read").textContent = QS[sel] + ": " + usd(+r[ix.aum_usd]) + " across " + (+r[ix.n_funds]).toLocaleString("en-US") +
+        " funds \u2014 Hybrid ETF+MF " + usd(+r[ix.hybrid_etf_aum_usd]) + " (" + r[ix.hybrid_etf_n_funds] +
+        "), Standalone ETF " + usd(+r[ix.standalone_etf_aum_usd]) + ", Mutual Fund " + usd(+r[ix.n1a_mutual_fund_aum_usd]) +
+        ", UIT ETF " + usd(+r[ix.uit_etf_aum_usd]) + " | Quarter-start vintage: " + usd(+r[ix.quarter_start_aum_usd]) + " (" + r[ix.quarter_start_n_funds] + " funds)";
+
+      if (!el._wired) {
+        el._wired = true;
+        var h2 = function (ev) {
+          var s = el.querySelector("svg");
+          if (!s) return;
+          var rc = s.getBoundingClientRect(), px = (ev.clientX - rc.left) / rc.width * W;
+          var j = Math.max(0, Math.min(n - 1, Math.round((px - L) / (W - L - R) * (n - 1))));
+          if (j !== sel) { sel = j; drawAUM(); }
+        };
+        el.addEventListener("pointermove", h2);
+        el.addEventListener("click", h2);
+      }
+    }
+    drawAUM();
+  }).catch(function (e) { failMsg($("a-read"), "AUM series", e); });
+})();
+</script>
+</body>
+</html>

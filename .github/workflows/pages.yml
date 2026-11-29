@@ -1,0 +1,67 @@
+name: Deploy Dashboard to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: v0.1.0
+  DATA_ZIP: nport-dashboard-data-v0.1.0-1.zip
+  DATA_ZIP_SHA256: a8fa53318d0c755c78407c876d93ec6e8b20be3431343ffb6f336a2d3e53f7c8
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Download and SHA-256 verify release dashboard data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download "$RELEASE_TAG" --pattern "$DATA_ZIP" --repo "${{ github.repository }}"
+          echo "${DATA_ZIP_SHA256}  ${DATA_ZIP}" | sha256sum -c -
+
+      - name: Assemble static site directory
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          cp site/index.html _site/index.html
+          unzip -q "$DATA_ZIP" -d _site
+          test -f _site/index.html
+          test -f _site/data/aum-by-quarter.csv
+          test -f _site/data/stock-index.json
+          test -f _site/data/attrib/85.json
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
