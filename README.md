@@ -2,6 +2,8 @@
 
 A reproducible, clean-room, **Apache-2.0** Python/Polars pipeline producing a quarterly research panel of **U.S. passive equity fund flows, separate share-class returns, and lagged stock-level passive flow exposure** from **100% public SEC data** (no WRDS, CRSP, or Morningstar subscriptions required).
 
+[Open the interactive dashboard](https://goudarzimostafa.github.io/nport-panel/) to explore stock exposure, trace fund contributions to SEC filings, and compare quarterly fund flows.
+
 - **Coverage (`2020Q1`–`2025Q4`, 24 quarters):** `23,803` passive U.S. equity fund-quarters across `1,366` funds (`17,833` with all 3 months of flows by day 90, `5,667` partial 1–2 months, `303` with 0 flow months; AUM growing from **\$5.34T** in `2020Q1` to **\$12.67T** in `2025Q4`), `33,561` separate share-class return rows (`26,620` full 3-month, `5,966` 2-month, `975` 1-month), and `106,673` stock-quarter exposure rows across `6,236` SEC issuers.
 - **Verified invariants:** Zero duplicate keys across all 5 tables, zero NaN/Inf, **0/308,551** truncated-future causal replay diffs on the quarter-start vintage, `0` Tier 5 LEI look-ahead rows, `278/278` input files byte-verified against [data/manifest_sha256.json](data/manifest_sha256.json), **17/17** Phase 4 audit checks passing, and **93/93** unit + integration tests passing ([reports/panel_validation.md](reports/panel_validation.md)).
 - **Lightweight release outputs (`19.52 MB` / `18.61 MiB` total across 5 Parquet files):** Load `stock_passive_exposure.parquet` (`7.79 MB`) directly in Polars or rebuild everything from SHA-256-verified public inputs.
